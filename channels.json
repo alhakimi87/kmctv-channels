@@ -904,6 +904,168 @@
           "checked": "2026-12-26"
         }
       ]
+    },
+    {
+      "name": "قنوات عربية إضافية",
+      "channels": [
+        {
+          "id": "saudi_tv_extra",
+          "name": "السعودية",
+          "color": "#176B45",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
+          "source": "https://www.aloula.sa/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "saudi_ekhbariya_extra",
+          "name": "الإخبارية السعودية",
+          "color": "#24598F",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+          "source": "https://www.aloula.sa/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "sbc_sa",
+          "name": "قناة SBC",
+          "color": "#8A4B16",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
+          "source": "https://www.sbc.sa/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "saudi_thaqafiya_extra",
+          "name": "السعودية الثقافية",
+          "color": "#6B4E9B",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8",
+          "source": "https://www.aloula.sa/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "thikrayat_sa",
+          "name": "ذكريات",
+          "color": "#9A6A12",
+          "url": "https://aloula-redirect.vercel.app/3/playlist.m3u8",
+          "source": "https://www.aloula.sa/",
+          "note": "رابط تحويل مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "ajman_tv_ae",
+          "name": "عجمان",
+          "color": "#1D6F8C",
+          "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+          "source": "https://www.ajmantv.ae/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "fujairah_tv_ae",
+          "name": "الفجيرة",
+          "color": "#3F6B2A",
+          "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8",
+          "source": "https://www.fujairahtv.ae/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "sharjah_quran_radio_ae",
+          "name": "إذاعة الشارقة للقرآن الكريم",
+          "color": "#0B5D3B",
+          "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
+          "source": "https://sba.net.ae/",
+          "note": "بث إذاعي؛ قد يحتاج مشغّل التطبيق إلى دعم HLS الصوتي."
+        },
+        {
+          "id": "aljazeera_english_qa",
+          "name": "الجزيرة الإنجليزية",
+          "color": "#23568F",
+          "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
+          "source": "https://www.aljazeera.com/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "aljazeera2_qa",
+          "name": "الجزيرة 2",
+          "color": "#1F6E4A",
+          "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+          "source": "https://www.aljazeera.net/",
+          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "aljazeera_mubasher_alt",
+          "name": "الجزيرة مباشر - رابط بديل",
+          "color": "#1C6A9E",
+          "url": "https://live-hls-apps-ajm-v3-fa.getaj.net/AJM/index.m3u8",
+          "source": "https://www.aljazeera.net/video/live",
+          "note": "رابط بديل للقناة؛ قد يعرض نفس المحتوى الموجود في قسم الأخبار."
+        }
+      ]
+    },
+    {
+      "name": "قنوات عالمية",
+      "channels": [
+        {
+          "id": "france24_english",
+          "name": "فرانس 24 الإنجليزية",
+          "color": "#23568F",
+          "url": "https://live.france24.com/hls/live/2037222-b/F24_EN_HI_HLS/master_5000.m3u8",
+          "source": "https://www.france24.com/en/live",
+          "note": "قناة دولية مجانية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
+        },
+        {
+          "id": "france24_french",
+          "name": "فرانس 24 الفرنسية",
+          "color": "#9A3324",
+          "url": "https://live.france24.com/hls/live/2037218-b/F24_FR_HI_HLS/master_5000.m3u8",
+          "source": "https://www.france24.com/fr/direct",
+          "note": "قناة دولية مجانية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
+        },
+        {
+          "id": "trt_world",
+          "name": "TRT World",
+          "color": "#1F6E4A",
+          "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+          "source": "https://www.trtworld.com/",
+          "note": "قناة دولية؛ الرابط مدرج ضمن مصادر البث العامة ويحتاج اختبار تشغيل."
+        },
+        {
+          "id": "cgtn_english",
+          "name": "CGTN English",
+          "color": "#8A4B16",
+          "url": "https://news.cgtn.com/resource/live/english/cgtn-e.m3u8",
+          "source": "https://www.cgtn.com/",
+          "note": "قناة دولية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
+        },
+        {
+          "id": "nhk_world",
+          "name": "NHK World Japan",
+          "color": "#B3262D",
+          "url": "https://nhkworld-tv.akamaized.net/hls/live/2003458/nhkworld-tv/index_1M.m3u8",
+          "source": "https://www3.nhk.or.jp/nhkworld/",
+          "note": "قناة دولية؛ قد تتغير روابط CDN أو قيود الإتاحة."
+        },
+        {
+          "id": "nasa_tv",
+          "name": "NASA TV",
+          "color": "#24598F",
+          "url": "https://ntv1.akamaized.net/hls/live/2019002/NASA-NTV1-Public/master.m3u8",
+          "source": "https://www.nasa.gov/nasatv/",
+          "note": "بث عام تابع لناسا؛ يحتاج اختبار تشغيل داخل التطبيق."
+        },
+        {
+          "id": "dw_english",
+          "name": "DW English",
+          "color": "#4A5568",
+          "url": "https://dwamdstream103.akamaized.net/hls/live/2015525/dwstream103/master.m3u8",
+          "source": "https://www.dw.com/en/live-tv",
+          "note": "قناة دولية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
+        },
+        {
+          "id": "euronews_english",
+          "name": "يورونيوز الإنجليزية",
+          "color": "#6B4E9B",
+          "url": "https://euronews-euronews-world-1-eu.rakuten.wurl.tv/playlist.m3u8",
+          "source": "https://www.euronews.com/",
+          "note": "رابط بث عام متداول؛ لم يتم التحقق من استمرارية توفره."
+        }
+      ]
     }
   ]
 }
