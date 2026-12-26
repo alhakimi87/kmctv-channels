@@ -1,1264 +1,1599 @@
 {
-  "version": 7,
-  "updated": "2026-12-26",
-  "groups": [
+ "version": 8,
+ "updated": "2026-12-26",
+ "groups": [
+  {
+   "name": "القرآن الكريم",
+   "channels": [
     {
-      "name": "القرآن الكريم",
-      "channels": [
-        {
-          "id": "saudi_quran",
-          "name": "القرآن الكريم - مكة المكرمة",
-          "color": "#0B5D3B",
-          "source": "https://www.youtube.com/user/SaudiQuranTv",
-          "checked": "2026-12-26",
-          "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
-          "youtube_backup": "UCos52azQNBgW63_9uDJoPDA",
-          "note": "البث من شبكة Globecast، بدقة 480"
-        },
-        {
-          "id": "saudi_sunnah",
-          "name": "السنة النبوية - المدينة المنورة",
-          "color": "#1F6B52",
-          "source": "https://www.youtube.com/user/SaudiSunnahTv",
-          "checked": "2026-12-26",
-          "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
-          "youtube_backup": "UCROKYPep-UuODNwyipe6JMw",
-          "note": "البث من شبكة Globecast، بدقة 480"
-        },
-        {
-          "id": "qatar_quran",
-          "name": "قطر للقرآن الكريم",
-          "color": "#0F6B4F",
-          "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8",
-          "source": "https://www.qtv.qa/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "bahrain_quran",
-          "name": "البحرين للقرآن الكريم",
-          "color": "#14724A",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
-          "source": "https://www.mia.gov.bh/quran-kareem-tv/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "sudais_quran",
-          "name": "القرآن بصوت السديس",
-          "color": "#2C6E3F",
-          "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx016/playlist.m3u8",
-          "source": "https://shahid.mbc.net/ar/livestream/the-holy-quran-recited-by-al-sudais/livechannel-49923697545394",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "iqraaquran_sa",
-          "name": "اقرأ القرآن",
-          "color": "#5B4AA8",
-          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
-          "source": "https://iqraa.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "iqraaarabic_sa",
-          "name": "قناة اقرأ",
-          "color": "#1D6F8C",
-          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
-          "source": "https://iqraa.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alistiqamatv_om",
-          "name": "الاستقامة",
-          "color": "#9A3324",
-          "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
-          "source": "http://www.istiqama.tv/",
-          "checked": "2026-12-26"
-        }
-      ]
+     "id": "saudi_quran",
+     "name": "القرآن الكريم - مكة المكرمة",
+     "color": "#0B5D3B",
+     "source": "https://www.youtube.com/user/SaudiQuranTv",
+     "checked": "2026-12-26",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+     "youtube_backup": "UCos52azQNBgW63_9uDJoPDA",
+     "note": "البث من شبكة Globecast، بدقة 480",
+     "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png"
     },
     {
-      "name": "الأطفال",
-      "channels": [
-        {
-          "id": "spacetoon",
-          "name": "سبيستون",
-          "color": "#C77700",
-          "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
-          "source": "https://spacetoon.com/ar/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "atfal_mawaheb",
-          "name": "أطفال ومواهب",
-          "color": "#C2410C",
-          "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
-          "source": "https://atfal1.com/",
-          "checked": "2026-12-26",
-          "note": "البث من حساب القناة. موقعها لم يفتح وقت الفحص"
-        },
-        {
-          "id": "cn_arabic",
-          "name": "كرتون نتورك بالعربية (يوتيوب)",
-          "color": "#2B2B2B",
-          "youtube": "UCV_UnXMvco4uaqeMMBMWcxA",
-          "video": "DCOwDr3NaeA",
-          "source": "https://www.youtube.com/channel/UCV_UnXMvco4uaqeMMBMWcxA",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "ben10",
-          "name": "بن 10 (يوتيوب)",
-          "color": "#2F7D1F",
-          "youtube": "UCCkOlUJDMmxxMlfWr8NTQFw",
-          "video": "gyqOOJCL4gA",
-          "source": "https://www.youtube.com/channel/UCCkOlUJDMmxxMlfWr8NTQFw",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "miraculous",
-          "name": "ميراكولوس (يوتيوب)",
-          "color": "#B3202C",
-          "youtube": "UCxV4eYa5DL20VeY3_7d19Ig",
-          "video": "8D6qmCFOVXk",
-          "source": "https://www.youtube.com/channel/UCxV4eYa5DL20VeY3_7d19Ig",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "mansour",
-          "name": "مغامرات منصور (يوتيوب)",
-          "color": "#1D6FA5",
-          "youtube": "UCqiIbqnJB0AVTg6Z6QnZNdw",
-          "video": "-Ye42cCA4Pg",
-          "source": "https://www.youtube.com/channel/UCqiIbqnJB0AVTg6Z6QnZNdw",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "babybus",
-          "name": "بيبي باص بالعربية (يوتيوب)",
-          "color": "#B0457A",
-          "youtube": "UCHnhz7XCP6Zx6l22npF-yWA",
-          "video": "UMiaLAkP184",
-          "source": "https://www.youtube.com/channel/UCHnhz7XCP6Zx6l22npF-yWA",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "osratouna",
-          "name": "أسرتنا (يوتيوب)",
-          "color": "#5B4AA8",
-          "youtube": "UCWIdqSQekeGmUWlSFeCiEnA",
-          "video": "tqzMyx-_zXA",
-          "source": "https://www.youtube.com/channel/UCWIdqSQekeGmUWlSFeCiEnA",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "mbc3_shahid",
-          "name": "MBC3 - شاهد",
-          "color": "#A31D32",
-          "url": "https://shahid.mbc.net/ar/livestream/mbc3/livechannel-816771",
-          "youtube": "UC12YWO1LML5RFbf7dPvfJWA",
-          "source": "https://shahid.mbc.net/ar/livestream/mbc3/livechannel-816771",
-          "checked": "2026-12-26",
-          "note": "صفحة البث الرسمية على شاهد؛ قد يظهر معاينة مجانية أو يتطلب الاشتراك حسب البلد والحقوق. ليست وصلة HLS مباشرة."
-        },
-        {
-          "id": "majid_kids_starzplay",
-          "name": "ماجد للأطفال - STARZPLAY",
-          "color": "#E67E22",
-          "url": "https://starzplay.com/channels/majidtv",
-          "source": "https://starzplay.com/channels/majidtv",
-          "checked": "2026-12-26",
-          "note": "قناة ماجد ضمن القنوات المباشرة على منصة STARZPLAY؛ الإتاحة قد تختلف حسب البلد والحساب. رابط صفحة منصة وليس HLS مباشراً."
-        },
-        {
-          "id": "toyor_aljanah_live",
-          "name": "طيور الجنة - البث الرسمي",
-          "color": "#E6A23C",
-          "url": "https://toyoraljanah.com/live-broadcast/",
-          "youtube": "UCozAuGJZ5MPoijz8IE_1Gtw",
-          "source": "https://toyoraljanah.com/",
-          "checked": "2026-12-26",
-          "note": "صفحة البث المباشر الرسمية للقناة؛ إن تعذر البث من الصفحة يمكن فتح قناة YouTube الرسمية. لم يتم التحقق من استمرارية البث من داخل التطبيق."
-        },
-        {
-          "id": "toyor_baby_official",
-          "name": "طيور بيبي",
-          "color": "#DB7B9B",
-          "url": "https://www.youtube.com/@toyorbabytv",
-          "source": "https://toyoraljanah.com/",
-          "checked": "2026-12-26",
-          "note": "القناة الرسمية على YouTube؛ محتوى أطفال حسب الطلب وليست بالضرورة بثاً تلفزيونياً مباشراً مستمراً."
-        },
-        {
-          "id": "karameesh_official",
-          "name": "كراميش",
-          "color": "#D97706",
-          "youtube": "UCZ7V5FSAdPkRjPf64pPx9-Q",
-          "source": "https://www.karameesh.jo/",
-          "checked": "2026-12-26",
-          "note": "قناة YouTube الرسمية لكراميش؛ برامج وأغانٍ للأطفال، وليست بثاً فضائياً مباشراً متواصلاً."
-        },
-        {
-          "id": "shehab_kids_official",
-          "name": "شهاب للأطفال",
-          "color": "#2874A6",
-          "youtube": "UC4NsJfTdrrVByHXHM0zfbRg",
-          "source": "https://shehab.tv/",
-          "checked": "2026-12-26",
-          "note": "القناة الرسمية لشهاب على YouTube؛ أناشيد وبرامج تعليمية وترفيهية للأطفال."
-        },
-        {
-          "id": "marah_tv_official",
-          "name": "مرح TV",
-          "color": "#C05A9B",
-          "url": "https://www.youtube.com/@MarahTvtube",
-          "source": "https://www.pixitoon.com/marah-tv",
-          "checked": "2026-12-26",
-          "note": "قناة مرح الرسمية على YouTube بحسب موقع الشركة المنتجة Pixitoon؛ محتوى أطفال حسب الطلب وليس بثاً مباشراً مستمراً."
-        },
-        {
-          "id": "koogi_tv_official",
-          "name": "كوچي للأطفال",
-          "color": "#4B65A8",
-          "youtube": "UCDvtkqZTbQOPttxZEYlftWw",
-          "source": "https://koogi.tv/",
-          "checked": "2026-12-26",
-          "note": "القناة الرسمية على YouTube؛ محتوى أطفال وتعليمي، وليست بالضرورة بثاً تلفزيونياً مباشراً."
-        },
-        {
-          "id": "peppa_pig_arabic",
-          "name": "بيبا بيج بالعربية",
-          "color": "#E68AA8",
-          "youtube": "UCdj8zNhAGnSjM8nBM07XRJw",
-          "source": "https://www.youtube.com/channel/UCdj8zNhAGnSjM8nBM07XRJw",
-          "checked": "2026-12-26",
-          "note": "قناة YouTube موثقة لبيبا بيج بالعربية؛ حلقات ومقاطع حسب الطلب وليست قناة بث مباشر."
-        },
-        {
-          "id": "pbs_kids_live",
-          "name": "PBS KIDS - مباشر",
-          "color": "#2471A3",
-          "url": "https://pbskids.org/videos/watch/live",
-          "youtube": "UCrNnk0wFBnCS1awGjq_ijGQ",
-          "source": "https://www.pbs.org/parents/where-to-watch-pbs-kids",
-          "checked": "2026-12-26",
-          "note": "صفحة المشاهدة المباشرة الرسمية ومرتبطة بمحطات PBS المحلية؛ قد يختلف توفر البث حسب الموقع الجغرافي."
-        },
-        {
-          "id": "disney_jr_youtube",
-          "name": "Disney Jr.",
-          "color": "#3B6CB7",
-          "youtube": "UCNcdbMyA59zE-Vk668bKWOg",
-          "source": "https://www.youtube.com/@disneyjr",
-          "checked": "2026-12-26",
-          "note": "قناة YouTube الرسمية لـ Disney Jr. وتتضمن مقاطع وحلقات وبثوثاً خاصة؛ ليست بديلاً عن اشتراك القناة التلفزيونية."
-        },
-        {
-          "id": "nick_jr_youtube",
-          "name": "Nick Jr.",
-          "color": "#259B8F",
-          "youtube": "UCUe6ZpY6TJ0no8jI4l2iLxw",
-          "source": "https://www.youtube.com/@nickjr",
-          "checked": "2026-12-26",
-          "note": "قناة YouTube الرسمية لـ Nick Jr. لمقاطع وبرامج الأطفال؛ القناة التلفزيونية الخطية قد تتطلب اشتراكاً."
-        },
-        {
-          "id": "natgeo_kids",
-          "name": "National Geographic Kids",
-          "color": "#8B7B28",
-          "youtube": "UCXVCgDuD_QCkI7gTKU7-tpg",
-          "source": "https://www.youtube.com/@natgeokids",
-          "checked": "2026-12-26",
-          "note": "القناة الرسمية للأطفال من National Geographic؛ تتضمن أيضاً بثوثاً طويلة مباشرة للطبيعة."
-        },
-        {
-          "id": "3abn_kids_live",
-          "name": "3ABN Kids - مباشر 24/7",
-          "color": "#32845B",
-          "url": "https://3abnkids.tv/watch_3abnkids.html",
-          "source": "https://3abn.org/watch/",
-          "checked": "2026-12-26",
-          "note": "الموقع الرسمي يعلن بثاً للأطفال على مدار 24 ساعة طوال أيام الأسبوع؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "kartoon_channel_live",
-          "name": "Kartoon Channel! - مباشر",
-          "color": "#7D5AA6",
-          "url": "https://starzplay.com/en/movies/kartoon-channel-live/534335528385",
-          "source": "https://starzplay.com/en/movies/kartoon-channel-live/534335528385",
-          "checked": "2026-12-26",
-          "note": "قناة أطفال مباشرة مدرجة مجاناً على STARZPLAY؛ قد تتغير الإتاحة حسب البلد والحساب. رابط منصة وليس HLS مباشراً."
-        }
-      ]
+     "id": "saudi_sunnah",
+     "name": "السنة النبوية - المدينة المنورة",
+     "color": "#1F6B52",
+     "source": "https://www.youtube.com/user/SaudiSunnahTv",
+     "checked": "2026-12-26",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+     "youtube_backup": "UCROKYPep-UuODNwyipe6JMw",
+     "note": "البث من شبكة Globecast، بدقة 480",
+     "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png"
     },
     {
-      "name": "الرياضة",
-      "channels": [
-        {
-          "id": "bahrain_sport1",
-          "name": "البحرين الرياضية 1",
-          "color": "#A3262A",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-          "source": "https://www.mia.gov.bh/bahrain-sport-1/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "beinsports1_qa",
-          "name": "beIN Sports 1",
-          "color": "#8A4B16",
-          "url": "https://connect.bein.com/",
-          "source": "https://www.bein.com/en/general-faq/",
-          "checked": "2026-12-26",
-          "note": "رابط منصة beIN CONNECT الرسمية؛ اختر القناة بعد تسجيل الدخول، وقد تتطلب القنوات الرياضية المدفوعة اشتراكاً مناسباً. هذا رابط منصة وليس رابط HLS مباشر."
-        },
-        {
-          "id": "beinsports2_qa",
-          "name": "beIN Sports 2",
-          "color": "#8A4B16",
-          "url": "https://connect.bein.com/",
-          "source": "https://www.bein.com/en/general-faq/",
-          "checked": "2026-12-26",
-          "note": "رابط منصة beIN CONNECT الرسمية؛ اختر القناة بعد تسجيل الدخول، وقد تتطلب القنوات الرياضية المدفوعة اشتراكاً مناسباً. هذا رابط منصة وليس رابط HLS مباشر."
-        },
-        {
-          "id": "beinsports3_qa",
-          "name": "beIN Sports 3",
-          "color": "#8A4B16",
-          "url": "https://connect.bein.com/",
-          "source": "https://www.bein.com/en/general-faq/",
-          "checked": "2026-12-26",
-          "note": "رابط منصة beIN CONNECT الرسمية؛ اختر القناة بعد تسجيل الدخول، وقد تتطلب القنوات الرياضية المدفوعة اشتراكاً مناسباً. هذا رابط منصة وليس رابط HLS مباشر."
-        },
-        {
-          "id": "alkass1_qa",
-          "name": "قنوات الكأس 1",
-          "color": "#8A4B16",
-          "url": "https://shoof.alkass.net/live?ch=one",
-          "source": "https://www.alkass.net/index?pg_id=4",
-          "checked": "2026-12-26",
-          "note": "مشغل البث الرسمي لقناة الكأس الأولى عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "alkass2_qa",
-          "name": "قنوات الكأس 2",
-          "color": "#8A4B16",
-          "url": "https://shoof.alkass.net/live?ch=two",
-          "source": "https://www.alkass.net/index?pg_id=4",
-          "checked": "2026-12-26",
-          "note": "مشغل البث الرسمي لقناة الكأس الثانية عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "alkass3_qa",
-          "name": "قنوات الكأس 3",
-          "color": "#8A4B16",
-          "url": "https://shoof.alkass.net/live?ch=three",
-          "source": "https://www.alkass.net/index?pg_id=4",
-          "checked": "2026-12-26",
-          "note": "مشغل البث الرسمي لقناة الكأس الثالثة عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "alkass4_qa",
-          "name": "قنوات الكأس 4",
-          "color": "#8A4B16",
-          "url": "https://shoof.alkass.net/live?ch=four",
-          "source": "https://www.alkass.net/index?pg_id=4",
-          "checked": "2026-12-26",
-          "note": "مشغل البث الرسمي لقناة الكأس الرابعة عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "bahrain_sport2",
-          "name": "البحرين الرياضية 2",
-          "color": "#7F2650",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
-          "source": "https://www.mia.gov.bh/bahrain-sport-2/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "oman_sport",
-          "name": "عمان الرياضية",
-          "color": "#1D6F8C",
-          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
-          "source": "https://ayn.om/live/159",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "iraqia_sport",
-          "name": "العراقية الرياضية",
-          "color": "#1F6E4A",
-          "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
-          "source": "https://imn.iq/ar/channels/iraqi-sports",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "kuwait_sport",
-          "name": "الكويت الرياضية",
-          "color": "#24598F",
-          "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
-          "source": "https://51.com.kw/live/362",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "kuwait_sport2",
-          "name": "الكويت الرياضية 2",
-          "color": "#3B6E9E",
-          "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
-          "source": "https://51.com.kw/live/357",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "jordansport_jo",
-          "name": "الأردن الرياضية",
-          "color": "#6B4E9B",
-          "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
-          "source": "",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "bein_sports_fta",
-          "name": "beIN SPORTS (مجاني)",
-          "color": "#8A4B16",
-          "url": "https://connect.bein.com/",
-          "source": "https://www.bein.com/en/general-faq/",
-          "checked": "2026-12-26",
-          "note": "قناة مجانية حسب صفحة الأسئلة الرسمية لدى beIN؛ افتح منصة CONNECT واختر القناة. رابط المنصة الرسمي وليس HLS مباشر."
-        },
-        {
-          "id": "bein_sports_news_fta",
-          "name": "beIN SPORTS NEWS (مجاني)",
-          "color": "#8A4B16",
-          "url": "https://connect.bein.com/",
-          "source": "https://www.bein.com/en/general-faq/",
-          "checked": "2026-12-26",
-          "note": "قناة الأخبار المجانية حسب صفحة beIN الرسمية؛ افتح منصة CONNECT واختر القناة. رابط المنصة الرسمي وليس HLS مباشر."
-        },
-        {
-          "id": "ksa_sports1_official",
-          "name": "السعودية الرياضية 1",
-          "color": "#1D6F8C",
-          "url": "https://www.aloula.sa/live/ksa-sports1",
-          "source": "https://iptv-org.github.io/channels/sa/KSASports1",
-          "checked": "2026-12-26",
-          "note": "صفحة البث الرسمية لهيئة الإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "ksa_sports2_official",
-          "name": "السعودية الرياضية 2",
-          "color": "#1D6F8C",
-          "url": "https://www.aloula.sa/live/ksa-sports2",
-          "source": "https://iptv-org.github.io/channels/sa/KSASports2",
-          "checked": "2026-12-26",
-          "note": "صفحة البث الرسمية لهيئة الإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "ksa_sports3_official",
-          "name": "السعودية الرياضية 3",
-          "color": "#1D6F8C",
-          "url": "https://www.aloula.sa/live/ksa-sports3",
-          "source": "https://iptv-org.github.io/channels/sa/KSASports3",
-          "checked": "2026-12-26",
-          "note": "صفحة البث الرسمية لهيئة الإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "fifa_plus_live",
-          "name": "FIFA+ مباشر",
-          "color": "#24598F",
-          "url": "https://www.fifa.com/fifaplus",
-          "source": "https://www.fifa.com/en/articles/watch-100s-of-live-matches-on-fifa",
-          "checked": "2026-12-26",
-          "note": "منصة FIFA الرسمية المجانية للمباريات المختارة والبث المباشر حسب جدول وحقوق كل منطقة؛ ليست قناة تلفزيونية مستمرة ولا رابط HLS."
-        },
-        {
-          "id": "sharjah_sports_official",
-          "name": "الشارقة الرياضية",
-          "color": "#3B6E9E",
-          "url": "https://sba.net.ae/tv/channel/35",
-          "source": "https://www.youtube.com/channel/UCdF4bi6osRgJ_rXwCTGG3ZQ",
-          "checked": "2026-12-26",
-          "note": "صفحة القناة الرسمية التابعة لهيئة الشارقة للإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
-        },
-        {
-          "id": "abu_dhabi_sports_official",
-          "name": "أبوظبي الرياضية",
-          "color": "#24598F",
-          "url": "https://www.admn.ae/en/brand/4197607/abu-dhabi-sports?adsport=adsports2",
-          "source": "https://www.admn.ae/en/Article/4619110/under-a-strategic-partnership-with-abu-dhabi-media-adtv-cont",
-          "checked": "2026-12-26",
-          "note": "الوصول إلى البث الرسمي لقنوات أبوظبي الرياضية عبر قسم ADMN في STARZPLAY؛ قد يتطلب فتح التطبيق/المنصة."
-        }
-      ]
+     "id": "qatar_quran",
+     "name": "قطر للقرآن الكريم",
+     "color": "#0F6B4F",
+     "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8",
+     "source": "https://www.qtv.qa/",
+     "checked": "2026-12-26",
+     "logo": "https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg"
     },
     {
-      "name": "الأخبار",
-      "channels": [
-        {
-          "id": "aljazeera",
-          "name": "الجزيرة",
-          "color": "#9A6A12",
-          "url": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8",
-          "source": "https://www.aljazeera.net/video/live",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "aljazeera_mubasher",
-          "name": "الجزيرة مباشر",
-          "color": "#1C6A9E",
-          "url": "https://live-hls-web-ajm-gcp.thehlive.com/AJM/index.m3u8",
-          "source": "https://www.aljazeera.net/video/live",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alarabiya",
-          "name": "العربية",
-          "color": "#B4531A",
-          "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
-          "source": "https://www.alarabiya.net/live-stream",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alhadath",
-          "name": "الحدث",
-          "color": "#A12A2A",
-          "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
-          "source": "https://www.alhadath.net/live-stream",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "skynews",
-          "name": "سكاي نيوز عربية",
-          "color": "#8E1F3A",
-          "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
-          "source": "https://www.skynewsarabia.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "asharq",
-          "name": "الشرق للأخبار",
-          "color": "#23568F",
-          "url": "https://live-news-v2.asharq.com/asharq.m3u8",
-          "source": "https://asharq.com/videos/live/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "dw",
-          "name": "DW عربية",
-          "color": "#1B4F86",
-          "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
-          "source": "https://www.dw.com/ar/live-tv/channel-arabic",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "aljazeeramubasher24_qa",
-          "name": "الجزيرة مباشر 24",
-          "color": "#23568F",
-          "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
-          "source": "https://www.aljazeeramubasher.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alarabiyabusiness_ae",
-          "name": "العربية Business",
-          "color": "#1F6E4A",
-          "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
-          "source": "https://www.alarabiya.net/aswaq",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alarabiyaprograms_ae",
-          "name": "العربية برامج",
-          "color": "#8A4B16",
-          "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
-          "source": "https://www.alarabiya.net/programs",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alarabytv_qa",
-          "name": "التلفزيون العربي",
-          "color": "#7F2650",
-          "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
-          "source": "https://www.alaraby.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "cnbcarabiya_ae",
-          "name": "CNBC عربية",
-          "color": "#5B4AA8",
-          "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
-          "source": "https://www.cnbcarabia.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "almashhad_ae",
-          "name": "المشهد",
-          "color": "#1D6F8C",
-          "url": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8",
-          "source": "https://almashhad.com",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "france24_fr",
-          "name": "فرانس 24 عربي",
-          "color": "#9A3324",
-          "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
-          "source": "https://www.france24.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "rtarabic_ru",
-          "name": "RT عربي",
-          "color": "#3F6B2A",
-          "url": "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8",
-          "source": "https://arabic.rt.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "trtarabi_tr",
-          "name": "TRT عربي",
-          "color": "#4A5568",
-          "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
-          "source": "https://www.trtarabi.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "cgtnarabic_cn",
-          "name": "CGTN العربية",
-          "color": "#6B4E9B",
-          "url": "https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8",
-          "source": "https://arabic.cgtn.com/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "ktvnews_kw",
-          "name": "الكويت الإخبارية",
-          "color": "#23568F",
-          "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
-          "source": "https://media.gov.kw/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "omantvmubashir_om",
-          "name": "عُمان مباشر",
-          "color": "#1F6E4A",
-          "url": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
-          "source": "http://part.gov.om/part/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "inews_iq",
-          "name": "آي نيوز",
-          "color": "#8A4B16",
-          "url": "https://live.i-news.tv/hls/stream.m3u8",
-          "source": "",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "rudawtv_iq",
-          "name": "روداو",
-          "color": "#7F2650",
-          "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
-          "source": "https://rudaw.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "shamstv_iq",
-          "name": "شمس",
-          "color": "#5B4AA8",
-          "url": "https://stream.shams.tv/hls/stream.m3u8",
-          "source": "https://shams.tv",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "syriatv_sy",
-          "name": "تلفزيون سوريا",
-          "color": "#1D6F8C",
-          "url": "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8",
-          "source": "https://www.syria.tv/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "halabtodaytv_sy",
-          "name": "حلب اليوم",
-          "color": "#9A3324",
-          "url": "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
-          "source": "https://halabtodaytv.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "palestinemubasher_ps",
-          "name": "فلسطين مباشر",
-          "color": "#3F6B2A",
-          "url": "https://pbc.furrera.ps/palestinelivehd/index.m3u8",
-          "source": "https://www.pbc.ps/palestinemubasherchannel",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "maantv_ps",
-          "name": "معًا",
-          "color": "#4A5568",
-          "url": "https://htvmada.mada.ps:4443/maannews/index.m3u8",
-          "source": "https://www.maannews.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "wattantv_ps",
-          "name": "وطن (فلسطين)",
-          "color": "#6B4E9B",
-          "url": "https://htvmada.mada.ps:4443/wattan/index.m3u8",
-          "source": "https://wattan.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alnajahnews_ps",
-          "name": "النجاح الإخبارية",
-          "color": "#23568F",
-          "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8",
-          "source": "https://nn.najah.edu",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "medi1tvarabic_ma",
-          "name": "ميدي 1 تيفي",
-          "color": "#1F6E4A",
-          "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8",
-          "source": "https://medi1tv.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "medi1tvmaghreb_ma",
-          "name": "ميدي 1 المغرب العربي",
-          "color": "#8A4B16",
-          "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8",
-          "source": "https://medi1tv.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "al24news_dz",
-          "name": "الجزائر 24",
-          "color": "#7F2650",
-          "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
-          "source": "https://al24news.com/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "dabangatv_sd",
-          "name": "دبنقا",
-          "color": "#5B4AA8",
-          "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
-          "source": "https://www.dabangasudan.org/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "redtvlebanon_lb",
-          "name": "ريد تي في",
-          "color": "#1D6F8C",
-          "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
-          "source": "https://redtvlebanon.com",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "voiceoflebanon_lb",
-          "name": "صوت لبنان",
-          "color": "#9A3324",
-          "url": "https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8",
-          "source": "https://www.vdl.me",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "sahara24_mr",
-          "name": "صحراء 24",
-          "color": "#3F6B2A",
-          "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
-          "source": "https://saharamedias.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alyaumtv_ae",
-          "name": "اليوم",
-          "color": "#4A5568",
-          "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
-          "source": "",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alqahera_news",
-          "name": "القاهرة الإخبارية (يوتيوب)",
-          "color": "#4A5568",
-          "youtube": "UCktyejXTxWaKfrgp1Oq7CMQ",
-          "video": "AzJ2LvNa1Zs",
-          "source": "https://www.youtube.com/channel/UCktyejXTxWaKfrgp1Oq7CMQ",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "almamlaka",
-          "name": "المملكة (يوتيوب)",
-          "color": "#4A5568",
-          "youtube": "UC0jiFAzTgl17k7awGbuoYew",
-          "video": "YAQQ1RLfQtY",
-          "source": "https://www.youtube.com/channel/UC0jiFAzTgl17k7awGbuoYew",
-          "checked": "2026-12-26"
-        }
-      ]
+     "id": "bahrain_quran",
+     "name": "البحرين للقرآن الكريم",
+     "color": "#14724A",
+     "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
+     "source": "https://www.mia.gov.bh/quran-kareem-tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/er5hOK4.png"
     },
     {
-      "name": "قنوات عامة",
-      "channels": [
-        {
-          "id": "qatartelevision_qa",
-          "name": "تلفزيون قطر",
-          "color": "#23568F",
-          "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
-          "source": "http://www.qtv.qa/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "qatartelevision2_qa",
-          "name": "تلفزيون قطر 2",
-          "color": "#1F6E4A",
-          "url": "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
-          "source": "http://www.qtv.qa/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alrayyantv_qa",
-          "name": "قناة الريان",
-          "color": "#8A4B16",
-          "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
-          "source": "https://www.alrayyan.tv/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alarabytv2_qa",
-          "name": "العربي 2",
-          "color": "#7F2650",
-          "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
-          "source": "https://www.alaraby.com/alaraby2",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "ktv1_kw",
-          "name": "تلفزيون الكويت",
-          "color": "#5B4AA8",
-          "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
-          "source": "https://media.gov.kw/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "ktv2_kw",
-          "name": "الكويت 2",
-          "color": "#1D6F8C",
-          "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
-          "source": "https://media.gov.kw/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "ktvarabe_kw",
-          "name": "العربي (الكويت)",
-          "color": "#9A3324",
-          "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8",
-          "source": "https://media.gov.kw/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "bahraintv_bh",
-          "name": "تلفزيون البحرين",
-          "color": "#3F6B2A",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
-          "source": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "bahraininternational_bh",
-          "name": "البحرين الدولية",
-          "color": "#4A5568",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
-          "source": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "omantv_om",
-          "name": "تلفزيون سلطنة عُمان",
-          "color": "#6B4E9B",
-          "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
-          "source": "http://part.gov.om/part/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "sharjahtv_ae",
-          "name": "تلفزيون الشارقة",
-          "color": "#23568F",
-          "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
-          "source": "https://sba.net.ae/ar/tv/channel/34",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "sharjah2_ae",
-          "name": "الشارقة 2",
-          "color": "#1F6E4A",
-          "url": "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8",
-          "source": "",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alwoustatv_ae",
-          "name": "قناة الوسطى",
-          "color": "#8A4B16",
-          "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
-          "source": "https://sba.net.ae/ar/tv/channel/38",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alsharqiyaminkabla_ae",
-          "name": "الشرقية من كلباء",
-          "color": "#7F2650",
-          "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
-          "source": "",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "jordantv_jo",
-          "name": "التلفزيون الأردني",
-          "color": "#5B4AA8",
-          "url": "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8",
-          "source": "https://www.jrtv.gov.jo/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "ammantv_jo",
-          "name": "تلفزيون عمّان",
-          "color": "#1D6F8C",
-          "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
-          "source": "https://ammantv.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "aliraqia_iq",
-          "name": "العراقية",
-          "color": "#9A3324",
-          "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
-          "source": "http://imn.iq/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "utv_iq",
-          "name": "UTV العراق",
-          "color": "#3F6B2A",
-          "url": "https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8",
-          "source": "",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "alawlatv_iq",
-          "name": "الأولى",
-          "color": "#4A5568",
-          "url": "https://live.alawla.tv/hls/stream.m3u8",
-          "source": "https://alawla.tv/live.html",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "althania_sy",
-          "name": "الثانية",
-          "color": "#6B4E9B",
-          "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
-          "source": "https://www.althania.tv/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "otv_lb",
-          "name": "OTV",
-          "color": "#23568F",
-          "url": "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8",
-          "source": "https://www.otv.com.lb/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "lanatv_lb",
-          "name": "لنا",
-          "color": "#1F6E4A",
-          "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8",
-          "source": "https://ltv.com.lb/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "palestinesatellitechannel_ps",
-          "name": "تلفزيون فلسطين",
-          "color": "#8A4B16",
-          "url": "https://pbc.furrera.ps/palestinehd/index.m3u8",
-          "source": "https://www.pbc.ps/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "elwatania1_tn",
-          "name": "الوطنية الأولى",
-          "color": "#7F2650",
-          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
-          "source": "http://www.watania1.tn/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "elwatania2_tn",
-          "name": "الوطنية الثانية",
-          "color": "#5B4AA8",
-          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
-          "source": "http://www.watania2.tn/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "yementv",
-          "name": "اليمن الفضائية (الحكومة الشرعية)",
-          "color": "#1D6F8C",
-          "url": "https://live.yementv.tv/memfs/c79810a8-85f6-414f-980b-0ae14ad5228d.m3u8",
-          "source": "https://yementv.tv/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "watantv_eg",
-          "name": "وطن",
-          "color": "#9A3324",
-          "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8",
-          "source": "https://watanegypt.tv/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alqahera_walnas",
-          "name": "القاهرة والناس 2 (يوتيوب)",
-          "color": "#4A5568",
-          "youtube": "UCzWdc0aUo0IDk5ysLrt04hw",
-          "video": "RBYbt3n9Zs8",
-          "source": "https://www.youtube.com/channel/UCzWdc0aUo0IDk5ysLrt04hw",
-          "checked": "2026-12-26"
-        }
-      ]
+     "id": "sudais_quran",
+     "name": "القرآن بصوت السديس",
+     "color": "#2C6E3F",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx016/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream/the-holy-quran-recited-by-al-sudais/livechannel-49923697545394",
+     "checked": "2026-12-26"
     },
     {
-      "name": "وثائقي وثقافة",
-      "channels": [
-        {
-          "id": "aljazeeradocumentary_qa",
-          "name": "الجزيرة الوثائقية",
-          "color": "#3F6B2A",
-          "url": "https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8",
-          "source": "https://doc.aljazeera.net/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "asharqdocumentary_sa",
-          "name": "الشرق الوثائقية",
-          "color": "#4A5568",
-          "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
-          "source": "https://now.asharq.com/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D9%88%D8%AB%D8%A7%D8%A6%D9%82%D9%8A%D8%A9",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "asharqdiscovery_sa",
-          "name": "الشرق ديسكفري",
-          "color": "#6B4E9B",
-          "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
-          "source": "https://asharqdiscovery.com",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "ktvethraa_kw",
-          "name": "إثراء",
-          "color": "#23568F",
-          "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8",
-          "source": "https://media.gov.kw/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "ktvalqurain_kw",
-          "name": "القرين",
-          "color": "#1F6E4A",
-          "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8",
-          "source": "https://media.gov.kw/",
-          "checked": "2026-12-26",
-          "note": "لم يمكن فحص الرابط من المتصفح"
-        },
-        {
-          "id": "omantvcultural_om",
-          "name": "عُمان الثقافية",
-          "color": "#8A4B16",
-          "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
-          "source": "http://part.gov.om/part/",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "alrayyanoldtv_qa",
-          "name": "الريان القديم",
-          "color": "#7F2650",
-          "url": "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
-          "source": "https://www.alrayyan.tv/",
-          "checked": "2026-12-26"
-        }
-      ]
+     "id": "iqraaquran_sa",
+     "name": "اقرأ القرآن",
+     "color": "#5B4AA8",
+     "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
+     "source": "https://iqraa.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/HPVsIa4.png"
     },
     {
-      "name": "قنوات عربية إضافية",
-      "channels": [
-        {
-          "id": "saudi_tv_extra",
-          "name": "السعودية",
-          "color": "#176B45",
-          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
-          "source": "https://www.aloula.sa/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "saudi_ekhbariya_extra",
-          "name": "الإخبارية السعودية",
-          "color": "#24598F",
-          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
-          "source": "https://www.aloula.sa/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "sbc_sa",
-          "name": "قناة SBC",
-          "color": "#8A4B16",
-          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
-          "source": "https://www.sbc.sa/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "saudi_thaqafiya_extra",
-          "name": "السعودية الثقافية",
-          "color": "#6B4E9B",
-          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8",
-          "source": "https://www.aloula.sa/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "thikrayat_sa",
-          "name": "ذكريات",
-          "color": "#9A6A12",
-          "url": "https://aloula-redirect.vercel.app/3/playlist.m3u8",
-          "source": "https://www.aloula.sa/",
-          "note": "رابط تحويل مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "ajman_tv_ae",
-          "name": "عجمان",
-          "color": "#1D6F8C",
-          "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
-          "source": "https://www.ajmantv.ae/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "fujairah_tv_ae",
-          "name": "الفجيرة",
-          "color": "#3F6B2A",
-          "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8",
-          "source": "https://www.fujairahtv.ae/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "sharjah_quran_radio_ae",
-          "name": "إذاعة الشارقة للقرآن الكريم",
-          "color": "#0B5D3B",
-          "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
-          "source": "https://sba.net.ae/",
-          "note": "بث إذاعي؛ قد يحتاج مشغّل التطبيق إلى دعم HLS الصوتي."
-        },
-        {
-          "id": "aljazeera_english_qa",
-          "name": "الجزيرة الإنجليزية",
-          "color": "#23568F",
-          "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
-          "source": "https://www.aljazeera.com/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "aljazeera2_qa",
-          "name": "الجزيرة 2",
-          "color": "#1F6E4A",
-          "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
-          "source": "https://www.aljazeera.net/",
-          "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "aljazeera_mubasher_alt",
-          "name": "الجزيرة مباشر - رابط بديل",
-          "color": "#1C6A9E",
-          "url": "https://live-hls-apps-ajm-v3-fa.getaj.net/AJM/index.m3u8",
-          "source": "https://www.aljazeera.net/video/live",
-          "note": "رابط بديل للقناة؛ قد يعرض نفس المحتوى الموجود في قسم الأخبار."
-        }
-      ]
+     "id": "iqraaarabic_sa",
+     "name": "قناة اقرأ",
+     "color": "#1D6F8C",
+     "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
+     "source": "https://iqraa.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/HPVsIa4.png"
     },
     {
-      "name": "قنوات عالمية",
-      "channels": [
-        {
-          "id": "france24_english",
-          "name": "فرانس 24 الإنجليزية",
-          "color": "#23568F",
-          "url": "https://live.france24.com/hls/live/2037222-b/F24_EN_HI_HLS/master_5000.m3u8",
-          "source": "https://www.france24.com/en/live",
-          "note": "قناة دولية مجانية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
-        },
-        {
-          "id": "france24_french",
-          "name": "فرانس 24 الفرنسية",
-          "color": "#9A3324",
-          "url": "https://live.france24.com/hls/live/2037218-b/F24_FR_HI_HLS/master_5000.m3u8",
-          "source": "https://www.france24.com/fr/direct",
-          "note": "قناة دولية مجانية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
-        },
-        {
-          "id": "trt_world",
-          "name": "TRT World",
-          "color": "#1F6E4A",
-          "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
-          "source": "https://www.trtworld.com/",
-          "note": "قناة دولية؛ الرابط مدرج ضمن مصادر البث العامة ويحتاج اختبار تشغيل."
-        },
-        {
-          "id": "cgtn_english",
-          "name": "CGTN English",
-          "color": "#8A4B16",
-          "url": "https://news.cgtn.com/resource/live/english/cgtn-e.m3u8",
-          "source": "https://www.cgtn.com/",
-          "note": "قناة دولية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
-        },
-        {
-          "id": "nhk_world",
-          "name": "NHK World Japan",
-          "color": "#B3262D",
-          "url": "https://nhkworld-tv.akamaized.net/hls/live/2003458/nhkworld-tv/index_1M.m3u8",
-          "source": "https://www3.nhk.or.jp/nhkworld/",
-          "note": "قناة دولية؛ قد تتغير روابط CDN أو قيود الإتاحة."
-        },
-        {
-          "id": "nasa_tv",
-          "name": "NASA TV",
-          "color": "#24598F",
-          "url": "https://ntv1.akamaized.net/hls/live/2019002/NASA-NTV1-Public/master.m3u8",
-          "source": "https://www.nasa.gov/nasatv/",
-          "note": "بث عام تابع لناسا؛ يحتاج اختبار تشغيل داخل التطبيق."
-        },
-        {
-          "id": "dw_english",
-          "name": "DW English",
-          "color": "#4A5568",
-          "url": "https://dwamdstream103.akamaized.net/hls/live/2015525/dwstream103/master.m3u8",
-          "source": "https://www.dw.com/en/live-tv",
-          "note": "قناة دولية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم."
-        },
-        {
-          "id": "euronews_english",
-          "name": "يورونيوز الإنجليزية",
-          "color": "#6B4E9B",
-          "url": "https://euronews-euronews-world-1-eu.rakuten.wurl.tv/playlist.m3u8",
-          "source": "https://www.euronews.com/",
-          "note": "رابط بث عام متداول؛ لم يتم التحقق من استمرارية توفره."
-        }
-      ]
+     "id": "alistiqamatv_om",
+     "name": "الاستقامة",
+     "color": "#9A3324",
+     "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
+     "source": "http://www.istiqama.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/2FPtYZr.png"
+    },
+    {
+     "id": "sharjah_quran_radio_ae",
+     "name": "إذاعة الشارقة للقرآن الكريم",
+     "color": "#0B5D3B",
+     "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
+     "source": "https://sba.net.ae/",
+     "note": "بث إذاعي؛ قد يحتاج مشغّل التطبيق إلى دعم HLS الصوتي.",
+     "logo": "https://i.imgur.com/MxZlOvc.png"
+    },
+    {
+     "id": "alresalah",
+     "name": "الرسالة",
+     "color": "#3F6B2A",
+     "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://www.alresalah.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/7o4HgrP.png"
+    },
+    {
+     "id": "alsahat_ye",
+     "name": "الساحات",
+     "color": "#5B4AA8",
+     "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8",
+     "source": "https://alsahattv.com.ye/live.php",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/UVndAta.png"
+    },
+    {
+     "id": "iqraa_africa",
+     "name": "اقرأ أفريقيا وأوروبا",
+     "color": "#1F6E4A",
+     "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8",
+     "source": "https://iqraa.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/nUlZvSe.png"
+    },
+    {
+     "id": "aliman_lb",
+     "name": "الإيمان",
+     "color": "#8A4B16",
+     "url": "https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8",
+     "source": "https://www.alimantv.com.lb/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/4WKQppG.png"
+    },
+    {
+     "id": "fath_sunnah",
+     "name": "الفتح للسنة النبوية",
+     "color": "#7F2650",
+     "url": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8",
+     "source": "https://alfath.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/7VYJStp.png"
+    },
+    {
+     "id": "makkah_tv",
+     "name": "مكة",
+     "color": "#5B4AA8",
+     "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
+     "source": "https://makkahtv.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.ibb.co/r2k71w5N/download.png"
+    },
+    {
+     "id": "saudi_quran_radio",
+     "name": "إذاعة القرآن الكريم السعودية",
+     "color": "#1D6F8C",
+     "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
+     "source": "https://radioplus.sba.sa/ar/live/4",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/ut0kr4x.png"
+    },
+    {
+     "id": "nidaa_islam",
+     "name": "إذاعة نداء الإسلام",
+     "color": "#3F6B2A",
+     "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
+     "source": "https://www.aloula.sa/en/live/nidaalislam",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/laEk64E.png"
     }
-  ]
+   ]
+  },
+  {
+   "name": "الأطفال",
+   "channels": [
+    {
+     "id": "spacetoon",
+     "name": "سبيستون",
+     "color": "#C77700",
+     "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
+     "source": "https://spacetoon.com/ar/",
+     "checked": "2026-12-26",
+     "logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png"
+    },
+    {
+     "id": "atfal_mawaheb",
+     "name": "أطفال ومواهب",
+     "color": "#C2410C",
+     "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+     "source": "https://atfal1.com/",
+     "checked": "2026-12-26",
+     "note": "البث من حساب القناة. موقعها لم يفتح وقت الفحص",
+     "logo": "https://i.imgur.com/Y2BqP9m.png"
+    },
+    {
+     "id": "cn_arabic",
+     "name": "كرتون نتورك بالعربية (يوتيوب)",
+     "color": "#2B2B2B",
+     "youtube": "UCV_UnXMvco4uaqeMMBMWcxA",
+     "video": "DCOwDr3NaeA",
+     "source": "https://www.youtube.com/channel/UCV_UnXMvco4uaqeMMBMWcxA",
+     "checked": "2026-12-26",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png"
+    },
+    {
+     "id": "ben10",
+     "name": "بن 10 (يوتيوب)",
+     "color": "#2F7D1F",
+     "youtube": "UCCkOlUJDMmxxMlfWr8NTQFw",
+     "video": "gyqOOJCL4gA",
+     "source": "https://www.youtube.com/channel/UCCkOlUJDMmxxMlfWr8NTQFw",
+     "checked": "2026-12-26"
+    },
+    {
+     "id": "miraculous",
+     "name": "ميراكولوس (يوتيوب)",
+     "color": "#B3202C",
+     "youtube": "UCxV4eYa5DL20VeY3_7d19Ig",
+     "video": "8D6qmCFOVXk",
+     "source": "https://www.youtube.com/channel/UCxV4eYa5DL20VeY3_7d19Ig",
+     "checked": "2026-12-26"
+    },
+    {
+     "id": "mansour",
+     "name": "مغامرات منصور (يوتيوب)",
+     "color": "#1D6FA5",
+     "youtube": "UCqiIbqnJB0AVTg6Z6QnZNdw",
+     "video": "-Ye42cCA4Pg",
+     "source": "https://www.youtube.com/channel/UCqiIbqnJB0AVTg6Z6QnZNdw",
+     "checked": "2026-12-26"
+    },
+    {
+     "id": "babybus",
+     "name": "بيبي باص بالعربية (يوتيوب)",
+     "color": "#B0457A",
+     "youtube": "UCHnhz7XCP6Zx6l22npF-yWA",
+     "video": "UMiaLAkP184",
+     "source": "https://www.youtube.com/channel/UCHnhz7XCP6Zx6l22npF-yWA",
+     "checked": "2026-12-26"
+    },
+    {
+     "id": "osratouna",
+     "name": "أسرتنا (يوتيوب)",
+     "color": "#5B4AA8",
+     "youtube": "UCWIdqSQekeGmUWlSFeCiEnA",
+     "video": "tqzMyx-_zXA",
+     "source": "https://www.youtube.com/channel/UCWIdqSQekeGmUWlSFeCiEnA",
+     "checked": "2026-12-26"
+    },
+    {
+     "id": "karameesh_official",
+     "name": "كراميش",
+     "color": "#D97706",
+     "youtube": "UCZ7V5FSAdPkRjPf64pPx9-Q",
+     "source": "https://www.karameesh.jo/",
+     "checked": "2026-12-26",
+     "note": "قناة YouTube الرسمية لكراميش؛ برامج وأغانٍ للأطفال، وليست بثاً فضائياً مباشراً متواصلاً."
+    },
+    {
+     "id": "shehab_kids_official",
+     "name": "شهاب للأطفال",
+     "color": "#2874A6",
+     "youtube": "UC4NsJfTdrrVByHXHM0zfbRg",
+     "source": "https://shehab.tv/",
+     "checked": "2026-12-26",
+     "note": "القناة الرسمية لشهاب على YouTube؛ أناشيد وبرامج تعليمية وترفيهية للأطفال."
+    },
+    {
+     "id": "koogi_tv_official",
+     "name": "كوچي للأطفال",
+     "color": "#4B65A8",
+     "youtube": "UCDvtkqZTbQOPttxZEYlftWw",
+     "source": "https://koogi.tv/",
+     "checked": "2026-12-26",
+     "note": "القناة الرسمية على YouTube؛ محتوى أطفال وتعليمي، وليست بالضرورة بثاً تلفزيونياً مباشراً."
+    },
+    {
+     "id": "peppa_pig_arabic",
+     "name": "بيبا بيج بالعربية",
+     "color": "#E68AA8",
+     "youtube": "UCdj8zNhAGnSjM8nBM07XRJw",
+     "source": "https://www.youtube.com/channel/UCdj8zNhAGnSjM8nBM07XRJw",
+     "checked": "2026-12-26",
+     "note": "قناة YouTube موثقة لبيبا بيج بالعربية؛ حلقات ومقاطع حسب الطلب وليست قناة بث مباشر."
+    },
+    {
+     "id": "disney_jr_youtube",
+     "name": "Disney Jr.",
+     "color": "#3B6CB7",
+     "youtube": "UCNcdbMyA59zE-Vk668bKWOg",
+     "source": "https://www.youtube.com/@disneyjr",
+     "checked": "2026-12-26",
+     "note": "قناة YouTube الرسمية لـ Disney Jr. وتتضمن مقاطع وحلقات وبثوثاً خاصة؛ ليست بديلاً عن اشتراك القناة التلفزيونية."
+    },
+    {
+     "id": "nick_jr_youtube",
+     "name": "Nick Jr.",
+     "color": "#259B8F",
+     "youtube": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+     "source": "https://www.youtube.com/@nickjr",
+     "checked": "2026-12-26",
+     "note": "قناة YouTube الرسمية لـ Nick Jr. لمقاطع وبرامج الأطفال؛ القناة التلفزيونية الخطية قد تتطلب اشتراكاً."
+    },
+    {
+     "id": "natgeo_kids",
+     "name": "National Geographic Kids",
+     "color": "#8B7B28",
+     "youtube": "UCXVCgDuD_QCkI7gTKU7-tpg",
+     "source": "https://www.youtube.com/@natgeokids",
+     "checked": "2026-12-26",
+     "note": "القناة الرسمية للأطفال من National Geographic؛ تتضمن أيضاً بثوثاً طويلة مباشرة للطبيعة."
+    }
+   ]
+  },
+  {
+   "name": "الرياضة",
+   "channels": [
+    {
+     "id": "bahrain_sport1",
+     "name": "البحرين الرياضية 1",
+     "color": "#A3262A",
+     "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+     "source": "https://www.mia.gov.bh/bahrain-sport-1/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/fBpLsbC.png"
+    },
+    {
+     "id": "bahrain_sport2",
+     "name": "البحرين الرياضية 2",
+     "color": "#7F2650",
+     "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+     "source": "https://www.mia.gov.bh/bahrain-sport-2/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/ZkuZmIo.png"
+    },
+    {
+     "id": "oman_sport",
+     "name": "عمان الرياضية",
+     "color": "#1D6F8C",
+     "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+     "source": "https://ayn.om/live/159",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/1omi7p8.png"
+    },
+    {
+     "id": "iraqia_sport",
+     "name": "العراقية الرياضية",
+     "color": "#1F6E4A",
+     "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+     "source": "https://imn.iq/ar/channels/iraqi-sports",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/DrrlxTO.png"
+    },
+    {
+     "id": "kuwait_sport",
+     "name": "الكويت الرياضية",
+     "color": "#24598F",
+     "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+     "source": "https://51.com.kw/live/362",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/R1hGX1d.png"
+    },
+    {
+     "id": "kuwait_sport2",
+     "name": "الكويت الرياضية 2",
+     "color": "#3B6E9E",
+     "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+     "source": "https://51.com.kw/live/357",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/l4oX0gf.png"
+    },
+    {
+     "id": "jordansport_jo",
+     "name": "الأردن الرياضية",
+     "color": "#6B4E9B",
+     "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/2EmrZPQ.png"
+    }
+   ]
+  },
+  {
+   "name": "أفلام ومسلسلات",
+   "channels": [
+    {
+     "id": "rotana_cinema",
+     "name": "روتانا سينما",
+     "color": "#23568F",
+     "url": "https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/pGgp38I.png"
+    },
+    {
+     "id": "rotana_cinema_eg",
+     "name": "روتانا سينما مصر",
+     "color": "#1F6E4A",
+     "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/dGlKoLW.png"
+    },
+    {
+     "id": "rotana_classic",
+     "name": "روتانا كلاسيك",
+     "color": "#8A4B16",
+     "url": "https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/pMMUvkt.png"
+    },
+    {
+     "id": "rotana_comedy",
+     "name": "روتانا كوميدي",
+     "color": "#7F2650",
+     "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/IlT8U6S.png"
+    },
+    {
+     "id": "rotana_drama",
+     "name": "روتانا دراما",
+     "color": "#5B4AA8",
+     "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/btnhPjZ.png"
+    },
+    {
+     "id": "aflam_shahid",
+     "name": "أفلام",
+     "color": "#23568F",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx001/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/cTLj7Yt.png"
+    },
+    {
+     "id": "movies_action",
+     "name": "أفلام أكشن",
+     "color": "#1F6E4A",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx011/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/NIVhISa.png"
+    },
+    {
+     "id": "movies_thriller",
+     "name": "أفلام إثارة",
+     "color": "#8A4B16",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx012/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/JWihdcl.png"
+    },
+    {
+     "id": "bab_alhara",
+     "name": "باب الحارة",
+     "color": "#7F2650",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx010/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/QtlnZbq.png"
+    },
+    {
+     "id": "maraya",
+     "name": "مرايا",
+     "color": "#5B4AA8",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx008/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png"
+    },
+    {
+     "id": "jordan_drama",
+     "name": "الأردن دراما",
+     "color": "#8A4B16",
+     "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/gvIAEsJ.png"
+    },
+    {
+     "id": "jordan_comedy",
+     "name": "الأردن كوميدي",
+     "color": "#7F2650",
+     "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/DuwwoO2.png"
+    },
+    {
+     "id": "zee_aflam",
+     "name": "زي أفلام",
+     "color": "#3F6B2A",
+     "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8",
+     "source": "http://www.zeeaflam.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/ZxknutA.png"
+    },
+    {
+     "id": "zee_alwan",
+     "name": "زي ألوان",
+     "color": "#4A5568",
+     "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
+     "source": "https://www.zeealwan.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/OLuCox7.png"
+    }
+   ]
+  },
+  {
+   "name": "قنوات عامة",
+   "channels": [
+    {
+     "id": "qatartelevision_qa",
+     "name": "تلفزيون قطر",
+     "color": "#23568F",
+     "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
+     "source": "http://www.qtv.qa/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/N5RB4sp.png"
+    },
+    {
+     "id": "qatartelevision2_qa",
+     "name": "تلفزيون قطر 2",
+     "color": "#1F6E4A",
+     "url": "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
+     "source": "http://www.qtv.qa/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/iWJxDUm.png"
+    },
+    {
+     "id": "alrayyantv_qa",
+     "name": "قناة الريان",
+     "color": "#8A4B16",
+     "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
+     "source": "https://www.alrayyan.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/Ts3RjTV.png"
+    },
+    {
+     "id": "alarabytv2_qa",
+     "name": "العربي 2",
+     "color": "#7F2650",
+     "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
+     "source": "https://www.alaraby.com/alaraby2",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/Gp5mNea.png"
+    },
+    {
+     "id": "ktv1_kw",
+     "name": "تلفزيون الكويت",
+     "color": "#5B4AA8",
+     "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
+     "source": "https://media.gov.kw/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/kG0d8Ay.png"
+    },
+    {
+     "id": "ktv2_kw",
+     "name": "الكويت 2",
+     "color": "#1D6F8C",
+     "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
+     "source": "https://media.gov.kw/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/hB57mNh.png"
+    },
+    {
+     "id": "ktvarabe_kw",
+     "name": "العربي (الكويت)",
+     "color": "#9A3324",
+     "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8",
+     "source": "https://media.gov.kw/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/jg3VAxO.png"
+    },
+    {
+     "id": "bahraintv_bh",
+     "name": "تلفزيون البحرين",
+     "color": "#3F6B2A",
+     "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
+     "source": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/LTD0jIm.png"
+    },
+    {
+     "id": "bahraininternational_bh",
+     "name": "البحرين الدولية",
+     "color": "#4A5568",
+     "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
+     "source": "https://www.mia.gov.bh/media-center/live-tv-and-radio/?lang=en",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/t6Lmntr.png"
+    },
+    {
+     "id": "omantv_om",
+     "name": "تلفزيون سلطنة عُمان",
+     "color": "#6B4E9B",
+     "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
+     "source": "http://part.gov.om/part/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/rBftT9x.png"
+    },
+    {
+     "id": "sharjahtv_ae",
+     "name": "تلفزيون الشارقة",
+     "color": "#23568F",
+     "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+     "source": "https://sba.net.ae/ar/tv/channel/34",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/Oz2bPOt.png"
+    },
+    {
+     "id": "sharjah2_ae",
+     "name": "الشارقة 2",
+     "color": "#1F6E4A",
+     "url": "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/Wd3Xvd1.png"
+    },
+    {
+     "id": "alwoustatv_ae",
+     "name": "قناة الوسطى",
+     "color": "#8A4B16",
+     "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+     "source": "https://sba.net.ae/ar/tv/channel/38",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/zgMqQPQ.png"
+    },
+    {
+     "id": "alsharqiyaminkabla_ae",
+     "name": "الشرقية من كلباء",
+     "color": "#7F2650",
+     "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/m4qheI4.png"
+    },
+    {
+     "id": "jordantv_jo",
+     "name": "التلفزيون الأردني",
+     "color": "#5B4AA8",
+     "url": "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8",
+     "source": "https://www.jrtv.gov.jo/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/0XozB5N.png"
+    },
+    {
+     "id": "ammantv_jo",
+     "name": "تلفزيون عمّان",
+     "color": "#1D6F8C",
+     "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
+     "source": "https://ammantv.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/5l7kw0b.png"
+    },
+    {
+     "id": "aliraqia_iq",
+     "name": "العراقية",
+     "color": "#9A3324",
+     "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
+     "source": "http://imn.iq/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/8qQouTW.jpg"
+    },
+    {
+     "id": "utv_iq",
+     "name": "UTV العراق",
+     "color": "#3F6B2A",
+     "url": "https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/9qFHjnu.png"
+    },
+    {
+     "id": "alawlatv_iq",
+     "name": "الأولى",
+     "color": "#4A5568",
+     "url": "https://live.alawla.tv/hls/stream.m3u8",
+     "source": "https://alawla.tv/live.html",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/3Kv0t3X.png"
+    },
+    {
+     "id": "althania_sy",
+     "name": "الثانية",
+     "color": "#6B4E9B",
+     "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
+     "source": "https://www.althania.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg"
+    },
+    {
+     "id": "otv_lb",
+     "name": "OTV",
+     "color": "#23568F",
+     "url": "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8",
+     "source": "https://www.otv.com.lb/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/toxFMeY.png"
+    },
+    {
+     "id": "lanatv_lb",
+     "name": "لنا",
+     "color": "#1F6E4A",
+     "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8",
+     "source": "https://ltv.com.lb/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/xPoycVY.png"
+    },
+    {
+     "id": "palestinesatellitechannel_ps",
+     "name": "تلفزيون فلسطين",
+     "color": "#8A4B16",
+     "url": "https://pbc.furrera.ps/palestinehd/index.m3u8",
+     "source": "https://www.pbc.ps/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/4B5FvmX.png"
+    },
+    {
+     "id": "elwatania1_tn",
+     "name": "الوطنية الأولى",
+     "color": "#7F2650",
+     "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
+     "source": "http://www.watania1.tn/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/gNr2V14.png"
+    },
+    {
+     "id": "elwatania2_tn",
+     "name": "الوطنية الثانية",
+     "color": "#5B4AA8",
+     "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+     "source": "http://www.watania2.tn/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/kgkrD3V.png"
+    },
+    {
+     "id": "yementv",
+     "name": "اليمن الفضائية (الحكومة الشرعية)",
+     "color": "#1D6F8C",
+     "url": "https://live.yementv.tv/memfs/c79810a8-85f6-414f-980b-0ae14ad5228d.m3u8",
+     "source": "https://yementv.tv/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/wN3REXv.png"
+    },
+    {
+     "id": "watantv_eg",
+     "name": "وطن",
+     "color": "#9A3324",
+     "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8",
+     "source": "https://watanegypt.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/pZyKaUH.png"
+    },
+    {
+     "id": "rotana_khalijia",
+     "name": "روتانا خليجية",
+     "color": "#1D6F8C",
+     "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/6HMluzv.png"
+    },
+    {
+     "id": "lbc_sat",
+     "name": "LBC",
+     "color": "#9A3324",
+     "url": "https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp"
+    },
+    {
+     "id": "saudi_tv",
+     "name": "السعودية",
+     "color": "#6B4E9B",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8",
+     "source": "https://aloula.sba.sa/live/saudia",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/GRQTndk.png"
+    },
+    {
+     "id": "sudan_tv",
+     "name": "تلفزيون السودان",
+     "color": "#1F6E4A",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/XUPAYAA.png"
+    },
+    {
+     "id": "libya_wataniya",
+     "name": "ليبيا الوطنية",
+     "color": "#8A4B16",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8",
+     "source": "http://www.ltv.ly/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/KSUny9D.jpeg"
+    },
+    {
+     "id": "ch2m_alt",
+     "name": "دوزيم موند",
+     "color": "#7F2650",
+     "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+     "source": "https://2m.ma/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/MvpntzA.png"
+    },
+    {
+     "id": "wasat_ly",
+     "name": "الوسط ليبيا",
+     "color": "#1D6F8C",
+     "url": "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8",
+     "source": "http://wasat.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/f9pL2NE.png"
+    },
+    {
+     "id": "almasar_ly",
+     "name": "المسار ليبيا",
+     "color": "#9A3324",
+     "url": "https://starmenajo.com/hls/almasar/index.m3u8",
+     "source": "https://almasartv.ly/",
+     "checked": "2026-12-26",
+     "logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU"
+    },
+    {
+     "id": "musawa_ps",
+     "name": "مساواة",
+     "color": "#3F6B2A",
+     "url": "https://pbc.furrera.ps/musawahd/index.m3u8",
+     "source": "https://musawachannel.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/GB2Q9kl.png"
+    },
+    {
+     "id": "samarra_iq",
+     "name": "سامراء",
+     "color": "#6B4E9B",
+     "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
+     "source": "http://www.samarra.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/7uQoIXi.png"
+    },
+    {
+     "id": "tele_liban",
+     "name": "تلفزيون لبنان",
+     "color": "#23568F",
+     "url": "https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8",
+     "source": "http://www.teleliban.com.lb/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/5VPYxJi.png"
+    },
+    {
+     "id": "alshallal",
+     "name": "الشلال",
+     "color": "#1F6E4A",
+     "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
+     "source": "https://www.alshallalchannel.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/otAHLRo.png"
+    },
+    {
+     "id": "hala_london",
+     "name": "هلا لندن",
+     "color": "#3F6B2A",
+     "url": "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8",
+     "source": "https://halalondon.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/bM4VZDH.png"
+    },
+    {
+     "id": "rajeen_ps",
+     "name": "راجعين",
+     "color": "#4A5568",
+     "url": "https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8",
+     "source": "https://www.rajeen.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/6Cx22ya.png"
+    },
+    {
+     "id": "saudi_radio",
+     "name": "إذاعة السعودية",
+     "color": "#9A3324",
+     "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/CvrR7wW.png"
+    },
+    {
+     "id": "riyadh_radio",
+     "name": "إذاعة الرياض",
+     "color": "#4A5568",
+     "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
+     "source": "https://www.aloula.sa/en/live/riyadhradio",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/8PH1Lak.png"
+    },
+    {
+     "id": "alqahera_walnas",
+     "name": "القاهرة والناس 2 (يوتيوب)",
+     "color": "#4A5568",
+     "youtube": "UCzWdc0aUo0IDk5ysLrt04hw",
+     "video": "RBYbt3n9Zs8",
+     "source": "https://www.youtube.com/channel/UCzWdc0aUo0IDk5ysLrt04hw",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/xa7RK5p.png"
+    }
+   ]
+  },
+  {
+   "name": "الأخبار",
+   "channels": [
+    {
+     "id": "aljazeera",
+     "name": "الجزيرة",
+     "color": "#9A6A12",
+     "url": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8",
+     "source": "https://www.aljazeera.net/video/live",
+     "checked": "2026-12-26",
+     "logo": "https://upload.wikimedia.org/wikipedia/ms/thumb/f/f2/Aljazeera_eng.svg/500px-Aljazeera_eng.svg.png"
+    },
+    {
+     "id": "aljazeera_mubasher",
+     "name": "الجزيرة مباشر",
+     "color": "#1C6A9E",
+     "url": "https://live-hls-web-ajm-gcp.thehlive.com/AJM/index.m3u8",
+     "source": "https://www.aljazeera.net/video/live",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/DfJI4t5.png"
+    },
+    {
+     "id": "alarabiya",
+     "name": "العربية",
+     "color": "#B4531A",
+     "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+     "source": "https://www.alarabiya.net/live-stream",
+     "checked": "2026-12-26",
+     "logo": "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png"
+    },
+    {
+     "id": "alhadath",
+     "name": "الحدث",
+     "color": "#A12A2A",
+     "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
+     "source": "https://www.alhadath.net/live-stream",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/De4SEWE.png"
+    },
+    {
+     "id": "skynews",
+     "name": "سكاي نيوز عربية",
+     "color": "#8E1F3A",
+     "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+     "source": "https://www.skynewsarabia.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/SvjU4h6.png"
+    },
+    {
+     "id": "asharq",
+     "name": "الشرق للأخبار",
+     "color": "#23568F",
+     "url": "https://live-news-v2.asharq.com/asharq.m3u8",
+     "source": "https://asharq.com/videos/live/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/bqRC3sl.png"
+    },
+    {
+     "id": "dw",
+     "name": "DW عربية",
+     "color": "#1B4F86",
+     "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
+     "source": "https://www.dw.com/ar/live-tv/channel-arabic",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/8MRNFb9.png"
+    },
+    {
+     "id": "aljazeeramubasher24_qa",
+     "name": "الجزيرة مباشر 24",
+     "color": "#23568F",
+     "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
+     "source": "https://www.aljazeeramubasher.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/DfJI4t5.png"
+    },
+    {
+     "id": "alarabiyabusiness_ae",
+     "name": "العربية Business",
+     "color": "#1F6E4A",
+     "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+     "source": "https://www.alarabiya.net/aswaq",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/eEV4r6J.jpg"
+    },
+    {
+     "id": "alarabiyaprograms_ae",
+     "name": "العربية برامج",
+     "color": "#8A4B16",
+     "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+     "source": "https://www.alarabiya.net/programs",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/Hoc3cfO.png"
+    },
+    {
+     "id": "alarabytv_qa",
+     "name": "التلفزيون العربي",
+     "color": "#7F2650",
+     "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
+     "source": "https://www.alaraby.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/YMqWEe4.png"
+    },
+    {
+     "id": "cnbcarabiya_ae",
+     "name": "CNBC عربية",
+     "color": "#5B4AA8",
+     "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
+     "source": "https://www.cnbcarabia.com/",
+     "checked": "2026-12-26",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png"
+    },
+    {
+     "id": "almashhad_ae",
+     "name": "المشهد",
+     "color": "#1D6F8C",
+     "url": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8",
+     "source": "https://almashhad.com",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/6G6fxs5.png"
+    },
+    {
+     "id": "france24_fr",
+     "name": "فرانس 24 عربي",
+     "color": "#9A3324",
+     "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
+     "source": "https://www.france24.com/",
+     "checked": "2026-12-26",
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
+    },
+    {
+     "id": "rtarabic_ru",
+     "name": "RT عربي",
+     "color": "#3F6B2A",
+     "url": "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8",
+     "source": "https://arabic.rt.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/G8vGrn1.png"
+    },
+    {
+     "id": "trtarabi_tr",
+     "name": "TRT عربي",
+     "color": "#4A5568",
+     "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+     "source": "https://www.trtarabi.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/dEfI2M9.png"
+    },
+    {
+     "id": "cgtnarabic_cn",
+     "name": "CGTN العربية",
+     "color": "#6B4E9B",
+     "url": "https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8",
+     "source": "https://arabic.cgtn.com/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/AkFFrS7.png"
+    },
+    {
+     "id": "ktvnews_kw",
+     "name": "الكويت الإخبارية",
+     "color": "#23568F",
+     "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
+     "source": "https://media.gov.kw/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/erZ0Ol1.png"
+    },
+    {
+     "id": "omantvmubashir_om",
+     "name": "عُمان مباشر",
+     "color": "#1F6E4A",
+     "url": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
+     "source": "http://part.gov.om/part/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/UkQTR5b.png"
+    },
+    {
+     "id": "inews_iq",
+     "name": "آي نيوز",
+     "color": "#8A4B16",
+     "url": "https://live.i-news.tv/hls/stream.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/9lOuzHQ.png"
+    },
+    {
+     "id": "rudawtv_iq",
+     "name": "روداو",
+     "color": "#7F2650",
+     "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
+     "source": "https://rudaw.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/Zo3IWOn.png"
+    },
+    {
+     "id": "shamstv_iq",
+     "name": "شمس",
+     "color": "#5B4AA8",
+     "url": "https://stream.shams.tv/hls/stream.m3u8",
+     "source": "https://shams.tv",
+     "checked": "2026-12-26",
+     "logo": "https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg"
+    },
+    {
+     "id": "syriatv_sy",
+     "name": "تلفزيون سوريا",
+     "color": "#1D6F8C",
+     "url": "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8",
+     "source": "https://www.syria.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/FjuVuXF.jpeg"
+    },
+    {
+     "id": "halabtodaytv_sy",
+     "name": "حلب اليوم",
+     "color": "#9A3324",
+     "url": "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
+     "source": "https://halabtodaytv.net/",
+     "checked": "2026-12-26",
+     "logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png"
+    },
+    {
+     "id": "palestinemubasher_ps",
+     "name": "فلسطين مباشر",
+     "color": "#3F6B2A",
+     "url": "https://pbc.furrera.ps/palestinelivehd/index.m3u8",
+     "source": "https://www.pbc.ps/palestinemubasherchannel",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/68llVTZ.png"
+    },
+    {
+     "id": "maantv_ps",
+     "name": "معًا",
+     "color": "#4A5568",
+     "url": "https://htvmada.mada.ps:4443/maannews/index.m3u8",
+     "source": "https://www.maannews.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/hRFa03k.png"
+    },
+    {
+     "id": "wattantv_ps",
+     "name": "وطن (فلسطين)",
+     "color": "#6B4E9B",
+     "url": "https://htvmada.mada.ps:4443/wattan/index.m3u8",
+     "source": "https://wattan.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/sf2A9vT.png"
+    },
+    {
+     "id": "alnajahnews_ps",
+     "name": "النجاح الإخبارية",
+     "color": "#23568F",
+     "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8",
+     "source": "https://nn.najah.edu",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/c2bwn4G.png"
+    },
+    {
+     "id": "medi1tvarabic_ma",
+     "name": "ميدي 1 تيفي",
+     "color": "#1F6E4A",
+     "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8",
+     "source": "https://medi1tv.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/3YsZPY6.jpeg"
+    },
+    {
+     "id": "medi1tvmaghreb_ma",
+     "name": "ميدي 1 المغرب العربي",
+     "color": "#8A4B16",
+     "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8",
+     "source": "https://medi1tv.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/F5OFQsp.jpeg"
+    },
+    {
+     "id": "al24news_dz",
+     "name": "الجزائر 24",
+     "color": "#7F2650",
+     "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
+     "source": "https://al24news.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/vyVEXYL.png"
+    },
+    {
+     "id": "dabangatv_sd",
+     "name": "دبنقا",
+     "color": "#5B4AA8",
+     "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
+     "source": "https://www.dabangasudan.org/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/BH1N6TA.png"
+    },
+    {
+     "id": "redtvlebanon_lb",
+     "name": "ريد تي في",
+     "color": "#1D6F8C",
+     "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
+     "source": "https://redtvlebanon.com",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/bWwY885.png"
+    },
+    {
+     "id": "voiceoflebanon_lb",
+     "name": "صوت لبنان",
+     "color": "#9A3324",
+     "url": "https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8",
+     "source": "https://www.vdl.me",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/f8WcqRY.png"
+    },
+    {
+     "id": "sahara24_mr",
+     "name": "صحراء 24",
+     "color": "#3F6B2A",
+     "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
+     "source": "https://saharamedias.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/pnzWYwT.png"
+    },
+    {
+     "id": "alyaumtv_ae",
+     "name": "اليوم",
+     "color": "#4A5568",
+     "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/rBixF3P.png"
+    },
+    {
+     "id": "aljazeera_english_qa",
+     "name": "الجزيرة الإنجليزية",
+     "color": "#23568F",
+     "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
+     "source": "https://www.aljazeera.com/",
+     "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق.",
+     "logo": "https://upload.wikimedia.org/wikipedia/ms/thumb/f/f2/Aljazeera_eng.svg/500px-Aljazeera_eng.svg.png"
+    },
+    {
+     "id": "aljazeera2_qa",
+     "name": "الجزيرة 2",
+     "color": "#1F6E4A",
+     "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+     "source": "https://www.aljazeera.net/",
+     "note": "رابط بث مدرج في قائمة iptv-org؛ يحتاج اختبار تشغيل داخل التطبيق.",
+     "logo": "https://i.imgur.com/miq8O1Q.png"
+    },
+    {
+     "id": "saudi_ekhbariya",
+     "name": "الإخبارية السعودية",
+     "color": "#23568F",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8",
+     "source": "https://www.alekhbariya.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/WcRlHQm.png"
+    },
+    {
+     "id": "alhiwar",
+     "name": "الحوار",
+     "color": "#5B4AA8",
+     "url": "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8",
+     "source": "https://www.alhiwar.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/UjOxwdd.png"
+    },
+    {
+     "id": "yemen_today",
+     "name": "اليمن اليوم",
+     "color": "#8A4B16",
+     "url": "https://video.yementdy.tv/hls/yementoday.m3u8",
+     "source": "http://www.yementoday.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/8TzcJu5.png"
+    },
+    {
+     "id": "almahriah",
+     "name": "المهرية",
+     "color": "#7F2650",
+     "url": "https://starmenajo.com/hls/almahriah/index.m3u8",
+     "source": "https://almahriah.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/GgEeTNr.png"
+    },
+    {
+     "id": "qbc_qa",
+     "name": "قناة QBC",
+     "color": "#1D6F8C",
+     "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8",
+     "source": "https://www.qbc.news/",
+     "checked": "2026-12-26",
+     "logo": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg"
+    },
+    {
+     "id": "altaghier_jo",
+     "name": "التغيير",
+     "color": "#9A3324",
+     "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
+     "source": "https://altaghier.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/YTyCBvB.png"
+    },
+    {
+     "id": "unews_lb",
+     "name": "يو نيوز",
+     "color": "#23568F",
+     "url": "https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8",
+     "source": "https://unews.com.lb/live",
+     "checked": "2026-12-26"
+    },
+    {
+     "id": "bloomberg_asharq",
+     "name": "اقتصاد الشرق مع بلومبرغ",
+     "color": "#6B4E9B",
+     "url": "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8",
+     "source": "https://asharq.com/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/bqRC3sl.png"
+    },
+    {
+     "id": "alqahera_news",
+     "name": "القاهرة الإخبارية (يوتيوب)",
+     "color": "#4A5568",
+     "youtube": "UCktyejXTxWaKfrgp1Oq7CMQ",
+     "video": "AzJ2LvNa1Zs",
+     "source": "https://www.youtube.com/channel/UCktyejXTxWaKfrgp1Oq7CMQ",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/37t7yfO.png"
+    },
+    {
+     "id": "almamlaka",
+     "name": "المملكة (يوتيوب)",
+     "color": "#4A5568",
+     "youtube": "UC0jiFAzTgl17k7awGbuoYew",
+     "video": "YAQQ1RLfQtY",
+     "source": "https://www.youtube.com/channel/UC0jiFAzTgl17k7awGbuoYew",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/UeTseMV.png"
+    }
+   ]
+  },
+  {
+   "name": "وثائقي وثقافة",
+   "channels": [
+    {
+     "id": "aljazeeradocumentary_qa",
+     "name": "الجزيرة الوثائقية",
+     "color": "#3F6B2A",
+     "url": "https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8",
+     "source": "https://doc.aljazeera.net/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/5dNJlLo.png"
+    },
+    {
+     "id": "asharqdocumentary_sa",
+     "name": "الشرق الوثائقية",
+     "color": "#4A5568",
+     "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+     "source": "https://now.asharq.com/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D9%88%D8%AB%D8%A7%D8%A6%D9%82%D9%8A%D8%A9",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/v6VsFEt.png"
+    },
+    {
+     "id": "asharqdiscovery_sa",
+     "name": "الشرق ديسكفري",
+     "color": "#6B4E9B",
+     "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+     "source": "https://asharqdiscovery.com",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/Czxi7yk.png"
+    },
+    {
+     "id": "ktvethraa_kw",
+     "name": "إثراء",
+     "color": "#23568F",
+     "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8",
+     "source": "https://media.gov.kw/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/hqEbc49.png"
+    },
+    {
+     "id": "ktvalqurain_kw",
+     "name": "القرين",
+     "color": "#1F6E4A",
+     "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8",
+     "source": "https://media.gov.kw/",
+     "checked": "2026-12-26",
+     "note": "لم يمكن فحص الرابط من المتصفح",
+     "logo": "https://i.imgur.com/naVEZtj.png"
+    },
+    {
+     "id": "omantvcultural_om",
+     "name": "عُمان الثقافية",
+     "color": "#8A4B16",
+     "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
+     "source": "http://part.gov.om/part/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/b38wNPK.png"
+    },
+    {
+     "id": "alrayyanoldtv_qa",
+     "name": "الريان القديم",
+     "color": "#7F2650",
+     "url": "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
+     "source": "https://www.alrayyan.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/4qB5iN0.png"
+    },
+    {
+     "id": "palestine_edu",
+     "name": "فلسطين التعليمية",
+     "color": "#4A5568",
+     "url": "https://pbc.furrera.ps/PalestineEDU/index.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/AwVHXyC.png"
+    },
+    {
+     "id": "story_ma",
+     "name": "ستوري",
+     "color": "#6B4E9B",
+     "url": "https://136044159.r.cdnsun.net/storychannel.m3u8",
+     "source": "https://storychannel.tv/",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/ZBV6xph.png"
+    },
+    {
+     "id": "jordan_kitchen",
+     "name": "مطبخ الأردن",
+     "color": "#5B4AA8",
+     "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/B45qcQX.png"
+    },
+    {
+     "id": "jordan_archive",
+     "name": "أرشيف الأردن",
+     "color": "#1D6F8C",
+     "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/8UrCl4k.png"
+    },
+    {
+     "id": "jordan_tourism",
+     "name": "سياحة الأردن",
+     "color": "#9A3324",
+     "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/gpeIoU9.png"
+    }
+   ]
+  },
+  {
+   "name": "موسيقى وطرب",
+   "channels": [
+    {
+     "id": "rotana_music",
+     "name": "روتانا موسيقى",
+     "color": "#4A5568",
+     "url": "https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/2zFQbQi.png"
+    },
+    {
+     "id": "rotana_clip",
+     "name": "روتانا كليب",
+     "color": "#6B4E9B",
+     "url": "https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8",
+     "source": "https://rotana.net/ar/channels",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/nhREk0o.png"
+    },
+    {
+     "id": "tarab",
+     "name": "طرب",
+     "color": "#1D6F8C",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx002/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png"
+    },
+    {
+     "id": "fairuz",
+     "name": "فيروز",
+     "color": "#9A3324",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx029/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png"
+    },
+    {
+     "id": "rabeh_saqer",
+     "name": "رابح صقر",
+     "color": "#3F6B2A",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx004/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png"
+    },
+    {
+     "id": "majid_almohandis",
+     "name": "ماجد المهندس",
+     "color": "#4A5568",
+     "url": "https://shd-amg-fast-cfrnt.mbcshahid.net/tx019/playlist.m3u8",
+     "source": "https://shahid.mbc.net/ar/livestream",
+     "checked": "2026-12-26",
+     "logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg"
+    },
+    {
+     "id": "radio9090",
+     "name": "راديو 9090",
+     "color": "#6B4E9B",
+     "url": "https://9090video.mobtada.com/hls/stream.m3u8",
+     "source": "https://www.9090.fm/",
+     "checked": "2026-12-26",
+     "logo": "https://www.9090.fm/images/logo.png"
+    },
+    {
+     "id": "chada_ma",
+     "name": "شدى",
+     "color": "#23568F",
+     "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+     "source": "https://chadatv.com/",
+     "checked": "2026-12-26",
+     "logo": "https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png"
+    },
+    {
+     "id": "jordan_songs",
+     "name": "أغاني الأردن",
+     "color": "#1F6E4A",
+     "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8",
+     "source": "",
+     "checked": "2026-12-26",
+     "logo": "https://i.imgur.com/1DE7Gmw.png"
+    }
+   ]
+  },
+  {
+   "name": "قنوات عالمية",
+   "channels": [
+    {
+     "id": "france24_english",
+     "name": "فرانس 24 الإنجليزية",
+     "color": "#23568F",
+     "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+     "source": "https://www.france24.com/en/live",
+     "note": "قناة دولية مجانية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم.",
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
+    },
+    {
+     "id": "france24_french",
+     "name": "فرانس 24 الفرنسية",
+     "color": "#9A3324",
+     "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
+     "source": "https://www.france24.com/fr/direct",
+     "note": "قناة دولية مجانية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم.",
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
+    },
+    {
+     "id": "trt_world",
+     "name": "TRT World",
+     "color": "#1F6E4A",
+     "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+     "source": "https://www.trtworld.com/",
+     "note": "قناة دولية؛ الرابط مدرج ضمن مصادر البث العامة ويحتاج اختبار تشغيل.",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png"
+    },
+    {
+     "id": "dw_english",
+     "name": "DW English",
+     "color": "#4A5568",
+     "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+     "source": "https://www.dw.com/en/live-tv",
+     "note": "قناة دولية؛ الرابط يحتاج اختبار تشغيل من شبكة المستخدم.",
+     "logo": "https://i.imgur.com/8MRNFb9.png"
+    }
+   ]
+  }
+ ]
 }
