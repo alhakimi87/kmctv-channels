@@ -608,7 +608,12 @@
   },
   {
    "name": "قنوات عامة",
-   "channels": [
+   "channels": [    {
+     "id": "test_qatar",
+     "name": "تجربة - قطر",
+     "color": "#B3202C",
+     "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8"
+    },
     {
      "id": "qatartelevision_qa",
      "name": "تلفزيون قطر",
