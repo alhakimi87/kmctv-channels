@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 10,
   "updated": "2026-12-26",
   "groups": [
     {
@@ -148,6 +148,144 @@
           "video": "tqzMyx-_zXA",
           "source": "https://www.youtube.com/channel/UCWIdqSQekeGmUWlSFeCiEnA",
           "checked": "2026-12-26"
+        },
+        {
+          "id": "mbc3_shahid",
+          "name": "MBC3 - شاهد",
+          "color": "#A31D32",
+          "url": "https://shahid.mbc.net/ar/livestream/mbc3/livechannel-816771",
+          "youtube": "UC12YWO1LML5RFbf7dPvfJWA",
+          "source": "https://shahid.mbc.net/ar/livestream/mbc3/livechannel-816771",
+          "checked": "2026-12-26",
+          "note": "صفحة البث الرسمية على شاهد؛ قد يظهر معاينة مجانية أو يتطلب الاشتراك حسب البلد والحقوق. ليست وصلة HLS مباشرة."
+        },
+        {
+          "id": "majid_kids_starzplay",
+          "name": "ماجد للأطفال - STARZPLAY",
+          "color": "#E67E22",
+          "url": "https://starzplay.com/channels/majidtv",
+          "source": "https://starzplay.com/channels/majidtv",
+          "checked": "2026-12-26",
+          "note": "قناة ماجد ضمن القنوات المباشرة على منصة STARZPLAY؛ الإتاحة قد تختلف حسب البلد والحساب. رابط صفحة منصة وليس HLS مباشراً."
+        },
+        {
+          "id": "toyor_aljanah_live",
+          "name": "طيور الجنة - البث الرسمي",
+          "color": "#E6A23C",
+          "url": "https://toyoraljanah.com/live-broadcast/",
+          "youtube": "UCozAuGJZ5MPoijz8IE_1Gtw",
+          "source": "https://toyoraljanah.com/",
+          "checked": "2026-12-26",
+          "note": "صفحة البث المباشر الرسمية للقناة؛ إن تعذر البث من الصفحة يمكن فتح قناة YouTube الرسمية. لم يتم التحقق من استمرارية البث من داخل التطبيق."
+        },
+        {
+          "id": "toyor_baby_official",
+          "name": "طيور بيبي",
+          "color": "#DB7B9B",
+          "url": "https://www.youtube.com/@toyorbabytv",
+          "source": "https://toyoraljanah.com/",
+          "checked": "2026-12-26",
+          "note": "القناة الرسمية على YouTube؛ محتوى أطفال حسب الطلب وليست بالضرورة بثاً تلفزيونياً مباشراً مستمراً."
+        },
+        {
+          "id": "karameesh_official",
+          "name": "كراميش",
+          "color": "#D97706",
+          "youtube": "UCZ7V5FSAdPkRjPf64pPx9-Q",
+          "source": "https://www.karameesh.jo/",
+          "checked": "2026-12-26",
+          "note": "قناة YouTube الرسمية لكراميش؛ برامج وأغانٍ للأطفال، وليست بثاً فضائياً مباشراً متواصلاً."
+        },
+        {
+          "id": "shehab_kids_official",
+          "name": "شهاب للأطفال",
+          "color": "#2874A6",
+          "youtube": "UC4NsJfTdrrVByHXHM0zfbRg",
+          "source": "https://shehab.tv/",
+          "checked": "2026-12-26",
+          "note": "القناة الرسمية لشهاب على YouTube؛ أناشيد وبرامج تعليمية وترفيهية للأطفال."
+        },
+        {
+          "id": "marah_tv_official",
+          "name": "مرح TV",
+          "color": "#C05A9B",
+          "url": "https://www.youtube.com/@MarahTvtube",
+          "source": "https://www.pixitoon.com/marah-tv",
+          "checked": "2026-12-26",
+          "note": "قناة مرح الرسمية على YouTube بحسب موقع الشركة المنتجة Pixitoon؛ محتوى أطفال حسب الطلب وليس بثاً مباشراً مستمراً."
+        },
+        {
+          "id": "koogi_tv_official",
+          "name": "كوچي للأطفال",
+          "color": "#4B65A8",
+          "youtube": "UCDvtkqZTbQOPttxZEYlftWw",
+          "source": "https://koogi.tv/",
+          "checked": "2026-12-26",
+          "note": "القناة الرسمية على YouTube؛ محتوى أطفال وتعليمي، وليست بالضرورة بثاً تلفزيونياً مباشراً."
+        },
+        {
+          "id": "peppa_pig_arabic",
+          "name": "بيبا بيج بالعربية",
+          "color": "#E68AA8",
+          "youtube": "UCdj8zNhAGnSjM8nBM07XRJw",
+          "source": "https://www.youtube.com/channel/UCdj8zNhAGnSjM8nBM07XRJw",
+          "checked": "2026-12-26",
+          "note": "قناة YouTube موثقة لبيبا بيج بالعربية؛ حلقات ومقاطع حسب الطلب وليست قناة بث مباشر."
+        },
+        {
+          "id": "pbs_kids_live",
+          "name": "PBS KIDS - مباشر",
+          "color": "#2471A3",
+          "url": "https://pbskids.org/videos/watch/live",
+          "youtube": "UCrNnk0wFBnCS1awGjq_ijGQ",
+          "source": "https://www.pbs.org/parents/where-to-watch-pbs-kids",
+          "checked": "2026-12-26",
+          "note": "صفحة المشاهدة المباشرة الرسمية ومرتبطة بمحطات PBS المحلية؛ قد يختلف توفر البث حسب الموقع الجغرافي."
+        },
+        {
+          "id": "disney_jr_youtube",
+          "name": "Disney Jr.",
+          "color": "#3B6CB7",
+          "youtube": "UCNcdbMyA59zE-Vk668bKWOg",
+          "source": "https://www.youtube.com/@disneyjr",
+          "checked": "2026-12-26",
+          "note": "قناة YouTube الرسمية لـ Disney Jr. وتتضمن مقاطع وحلقات وبثوثاً خاصة؛ ليست بديلاً عن اشتراك القناة التلفزيونية."
+        },
+        {
+          "id": "nick_jr_youtube",
+          "name": "Nick Jr.",
+          "color": "#259B8F",
+          "youtube": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+          "source": "https://www.youtube.com/@nickjr",
+          "checked": "2026-12-26",
+          "note": "قناة YouTube الرسمية لـ Nick Jr. لمقاطع وبرامج الأطفال؛ القناة التلفزيونية الخطية قد تتطلب اشتراكاً."
+        },
+        {
+          "id": "natgeo_kids",
+          "name": "National Geographic Kids",
+          "color": "#8B7B28",
+          "youtube": "UCXVCgDuD_QCkI7gTKU7-tpg",
+          "source": "https://www.youtube.com/@natgeokids",
+          "checked": "2026-12-26",
+          "note": "القناة الرسمية للأطفال من National Geographic؛ تتضمن أيضاً بثوثاً طويلة مباشرة للطبيعة."
+        },
+        {
+          "id": "3abn_kids_live",
+          "name": "3ABN Kids - مباشر 24/7",
+          "color": "#32845B",
+          "url": "https://3abnkids.tv/watch_3abnkids.html",
+          "source": "https://3abn.org/watch/",
+          "checked": "2026-12-26",
+          "note": "الموقع الرسمي يعلن بثاً للأطفال على مدار 24 ساعة طوال أيام الأسبوع؛ صفحة ويب وليست رابط HLS مباشر."
+        },
+        {
+          "id": "kartoon_channel_live",
+          "name": "Kartoon Channel! - مباشر",
+          "color": "#7D5AA6",
+          "url": "https://starzplay.com/en/movies/kartoon-channel-live/534335528385",
+          "source": "https://starzplay.com/en/movies/kartoon-channel-live/534335528385",
+          "checked": "2026-12-26",
+          "note": "قناة أطفال مباشرة مدرجة مجاناً على STARZPLAY؛ قد تتغير الإتاحة حسب البلد والحساب. رابط منصة وليس HLS مباشراً."
         }
       ]
     },
@@ -166,81 +304,64 @@
           "id": "beinsports1_qa",
           "name": "beIN Sports 1",
           "color": "#8A4B16",
-          "url": "http://primetv.cc.cd/beinfhd11/tracks-v1a1/mono.tbin.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/55494",
-          "checked": "2026-12-26"
+          "url": "https://connect.bein.com/",
+          "source": "https://www.bein.com/en/general-faq/",
+          "checked": "2026-12-26",
+          "note": "رابط منصة beIN CONNECT الرسمية؛ اختر القناة بعد تسجيل الدخول، وقد تتطلب القنوات الرياضية المدفوعة اشتراكاً مناسباً. هذا رابط منصة وليس رابط HLS مباشر."
         },
         {
           "id": "beinsports2_qa",
           "name": "beIN Sports 2",
           "color": "#8A4B16",
-          "url": "http://86.192.195.47:9034/stream/2/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/57851",
-          "checked": "2026-12-26"
+          "url": "https://connect.bein.com/",
+          "source": "https://www.bein.com/en/general-faq/",
+          "checked": "2026-12-26",
+          "note": "رابط منصة beIN CONNECT الرسمية؛ اختر القناة بعد تسجيل الدخول، وقد تتطلب القنوات الرياضية المدفوعة اشتراكاً مناسباً. هذا رابط منصة وليس رابط HLS مباشر."
         },
         {
           "id": "beinsports3_qa",
           "name": "beIN Sports 3",
           "color": "#8A4B16",
-          "url": "http://86.192.195.47:9034/stream/4/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/57853",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "beinsportsenglish1_qa",
-          "name": "beIN Sports English 1",
-          "color": "#8A4B16",
-          "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/61557",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "beinsportsenglish2_qa",
-          "name": "beIN Sports English 2",
-          "color": "#8A4B16",
-          "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/61558",
-          "checked": "2026-12-26"
-        },
-        {
-          "id": "beinsportsenglish3_qa",
-          "name": "beIN Sports English 3",
-          "color": "#8A4B16",
-          "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/61559",
-          "checked": "2026-12-26"
+          "url": "https://connect.bein.com/",
+          "source": "https://www.bein.com/en/general-faq/",
+          "checked": "2026-12-26",
+          "note": "رابط منصة beIN CONNECT الرسمية؛ اختر القناة بعد تسجيل الدخول، وقد تتطلب القنوات الرياضية المدفوعة اشتراكاً مناسباً. هذا رابط منصة وليس رابط HLS مباشر."
         },
         {
           "id": "alkass1_qa",
-          "name": "Al Kass 1",
+          "name": "قنوات الكأس 1",
           "color": "#8A4B16",
-          "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/62113",
-          "checked": "2026-12-26"
+          "url": "https://shoof.alkass.net/live?ch=one",
+          "source": "https://www.alkass.net/index?pg_id=4",
+          "checked": "2026-12-26",
+          "note": "مشغل البث الرسمي لقناة الكأس الأولى عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
         },
         {
           "id": "alkass2_qa",
-          "name": "Al Kass 2",
+          "name": "قنوات الكأس 2",
           "color": "#8A4B16",
-          "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/62114",
-          "checked": "2026-12-26"
+          "url": "https://shoof.alkass.net/live?ch=two",
+          "source": "https://www.alkass.net/index?pg_id=4",
+          "checked": "2026-12-26",
+          "note": "مشغل البث الرسمي لقناة الكأس الثانية عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
         },
         {
           "id": "alkass3_qa",
-          "name": "Al Kass 3",
+          "name": "قنوات الكأس 3",
           "color": "#8A4B16",
-          "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/62115",
-          "checked": "2026-12-26"
+          "url": "https://shoof.alkass.net/live?ch=three",
+          "source": "https://www.alkass.net/index?pg_id=4",
+          "checked": "2026-12-26",
+          "note": "مشغل البث الرسمي لقناة الكأس الثالثة عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
         },
         {
           "id": "alkass4_qa",
-          "name": "Al Kass 4",
+          "name": "قنوات الكأس 4",
           "color": "#8A4B16",
-          "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
-          "source": "https://github.com/iptv-org/iptv/issues/62116",
-          "checked": "2026-12-26"
+          "url": "https://shoof.alkass.net/live?ch=four",
+          "source": "https://www.alkass.net/index?pg_id=4",
+          "checked": "2026-12-26",
+          "note": "مشغل البث الرسمي لقناة الكأس الرابعة عبر منصة شووف؛ صفحة ويب وليست رابط HLS مباشر."
         },
         {
           "id": "bahrain_sport2",
@@ -289,6 +410,78 @@
           "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
           "source": "",
           "checked": "2026-12-26"
+        },
+        {
+          "id": "bein_sports_fta",
+          "name": "beIN SPORTS (مجاني)",
+          "color": "#8A4B16",
+          "url": "https://connect.bein.com/",
+          "source": "https://www.bein.com/en/general-faq/",
+          "checked": "2026-12-26",
+          "note": "قناة مجانية حسب صفحة الأسئلة الرسمية لدى beIN؛ افتح منصة CONNECT واختر القناة. رابط المنصة الرسمي وليس HLS مباشر."
+        },
+        {
+          "id": "bein_sports_news_fta",
+          "name": "beIN SPORTS NEWS (مجاني)",
+          "color": "#8A4B16",
+          "url": "https://connect.bein.com/",
+          "source": "https://www.bein.com/en/general-faq/",
+          "checked": "2026-12-26",
+          "note": "قناة الأخبار المجانية حسب صفحة beIN الرسمية؛ افتح منصة CONNECT واختر القناة. رابط المنصة الرسمي وليس HLS مباشر."
+        },
+        {
+          "id": "ksa_sports1_official",
+          "name": "السعودية الرياضية 1",
+          "color": "#1D6F8C",
+          "url": "https://www.aloula.sa/live/ksa-sports1",
+          "source": "https://iptv-org.github.io/channels/sa/KSASports1",
+          "checked": "2026-12-26",
+          "note": "صفحة البث الرسمية لهيئة الإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
+        },
+        {
+          "id": "ksa_sports2_official",
+          "name": "السعودية الرياضية 2",
+          "color": "#1D6F8C",
+          "url": "https://www.aloula.sa/live/ksa-sports2",
+          "source": "https://iptv-org.github.io/channels/sa/KSASports2",
+          "checked": "2026-12-26",
+          "note": "صفحة البث الرسمية لهيئة الإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
+        },
+        {
+          "id": "ksa_sports3_official",
+          "name": "السعودية الرياضية 3",
+          "color": "#1D6F8C",
+          "url": "https://www.aloula.sa/live/ksa-sports3",
+          "source": "https://iptv-org.github.io/channels/sa/KSASports3",
+          "checked": "2026-12-26",
+          "note": "صفحة البث الرسمية لهيئة الإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
+        },
+        {
+          "id": "fifa_plus_live",
+          "name": "FIFA+ مباشر",
+          "color": "#24598F",
+          "url": "https://www.fifa.com/fifaplus",
+          "source": "https://www.fifa.com/en/articles/watch-100s-of-live-matches-on-fifa",
+          "checked": "2026-12-26",
+          "note": "منصة FIFA الرسمية المجانية للمباريات المختارة والبث المباشر حسب جدول وحقوق كل منطقة؛ ليست قناة تلفزيونية مستمرة ولا رابط HLS."
+        },
+        {
+          "id": "sharjah_sports_official",
+          "name": "الشارقة الرياضية",
+          "color": "#3B6E9E",
+          "url": "https://sba.net.ae/tv/channel/35",
+          "source": "https://www.youtube.com/channel/UCdF4bi6osRgJ_rXwCTGG3ZQ",
+          "checked": "2026-12-26",
+          "note": "صفحة القناة الرسمية التابعة لهيئة الشارقة للإذاعة والتلفزيون؛ صفحة ويب وليست رابط HLS مباشر."
+        },
+        {
+          "id": "abu_dhabi_sports_official",
+          "name": "أبوظبي الرياضية",
+          "color": "#24598F",
+          "url": "https://www.admn.ae/en/brand/4197607/abu-dhabi-sports?adsport=adsports2",
+          "source": "https://www.admn.ae/en/Article/4619110/under-a-strategic-partnership-with-abu-dhabi-media-adtv-cont",
+          "checked": "2026-12-26",
+          "note": "الوصول إلى البث الرسمي لقنوات أبوظبي الرياضية عبر قسم ADMN في STARZPLAY؛ قد يتطلب فتح التطبيق/المنصة."
         }
       ]
     },
