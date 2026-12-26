@@ -162,6 +162,87 @@
      "source": "https://www.mia.gov.bh/bahrain-sport-1/",
      "checked": "2026-12-26"
     },
+  {
+    "id": "beinsports1_qa",
+    "name": "beIN Sports 1",
+    "color": "#8A4B16",
+    "url": "http://primetv.cc.cd/beinfhd11/tracks-v1a1/mono.tbin.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/55494",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "beinsports2_qa",
+    "name": "beIN Sports 2",
+    "color": "#8A4B16",
+    "url": "http://86.192.195.47:9034/stream/2/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/57851",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "beinsports3_qa",
+    "name": "beIN Sports 3",
+    "color": "#8A4B16",
+    "url": "http://86.192.195.47:9034/stream/4/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/57853",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "beinsportsenglish1_qa",
+    "name": "beIN Sports English 1",
+    "color": "#8A4B16",
+    "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/61557",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "beinsportsenglish2_qa",
+    "name": "beIN Sports English 2",
+    "color": "#8A4B16",
+    "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/61558",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "beinsportsenglish3_qa",
+    "name": "beIN Sports English 3",
+    "color": "#8A4B16",
+    "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/61559",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "alkass1_qa",
+    "name": "Al Kass 1",
+    "color": "#8A4B16",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/62113",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "alkass2_qa",
+    "name": "Al Kass 2",
+    "color": "#8A4B16",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/62114",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "alkass3_qa",
+    "name": "Al Kass 3",
+    "color": "#8A4B16",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/62115",
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "alkass4_qa",
+    "name": "Al Kass 4",
+    "color": "#8A4B16",
+    "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
+    "source": "https://github.com/iptv-org/iptv/issues/62116",
+    "checked": "2026-12-26"
+  },
+    
     {
      "id": "bahrain_sport2",
      "name": "البحرين الرياضية 2",
