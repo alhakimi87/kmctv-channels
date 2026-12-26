@@ -1,10 +1,30 @@
 {
- "version": 6,
+ "version": 7,
  "updated": "2026-12-26",
  "groups": [
   {
    "name": "القرآن الكريم",
    "channels": [
+    {
+     "id": "saudi_quran",
+     "name": "القرآن الكريم - مكة المكرمة",
+     "color": "#0B5D3B",
+     "source": "https://www.youtube.com/user/SaudiQuranTv",
+     "checked": "2026-12-26",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+     "youtube_backup": "UCos52azQNBgW63_9uDJoPDA",
+     "note": "البث من شبكة Globecast، بدقة 480"
+    },
+    {
+     "id": "saudi_sunnah",
+     "name": "السنة النبوية - المدينة المنورة",
+     "color": "#1F6B52",
+     "source": "https://www.youtube.com/user/SaudiSunnahTv",
+     "checked": "2026-12-26",
+     "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+     "youtube_backup": "UCROKYPep-UuODNwyipe6JMw",
+     "note": "البث من شبكة Globecast، بدقة 480"
+    },
     {
      "id": "qatar_quran",
      "name": "قطر للقرآن الكريم",
@@ -52,24 +72,6 @@
      "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
      "source": "http://www.istiqama.tv/",
      "checked": "2026-12-26"
-    },
-    {
-     "id": "saudi_quran",
-     "name": "القرآن الكريم - مكة المكرمة (يوتيوب)",
-     "color": "#0B5D3B",
-     "youtube": "UCos52azQNBgW63_9uDJoPDA",
-     "source": "https://www.youtube.com/user/SaudiQuranTv",
-     "checked": "2026-12-26",
-     "video": "IsJTAdC3-Jw"
-    },
-    {
-     "id": "saudi_sunnah",
-     "name": "السنة النبوية - المدينة المنورة (يوتيوب)",
-     "color": "#1F6B52",
-     "youtube": "UCROKYPep-UuODNwyipe6JMw",
-     "source": "https://www.youtube.com/user/SaudiSunnahTv",
-     "checked": "2026-12-26",
-     "video": "lsOqkXH9reI"
     }
    ]
   },
